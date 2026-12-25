@@ -1,0 +1,10168 @@
+{
+ "date": "20261225",
+ "session": "midday",
+ "criteria": "账户可买：沪深主板00/60（开户满3年·资产10万以内）· 价格≤20元 · 科技(电子/计算机/通信/传媒)+有色 · 非ST · 成交额≥8000万 · 基本面A/B档且无红旗（资格赛）",
+ "stocks": [
+  {
+   "code": "002236",
+   "name": "大华股份",
+   "sector": "科技",
+   "close": 14.84,
+   "chg": 0.2,
+   "stage": "B+",
+   "stageName": "B+_鱼头启动",
+   "score": 90,
+   "entry": "4/5",
+   "j": 63.5,
+   "amt20": "5.03亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、KDJ低位金叉、higher_low、放量阳线；60分钟12-25 11:30金叉 DIF +0.009（贴零轴），现价 14.840 > 60分钟MA20 14.822｜⚠️缩量待确认（金叉后无放量阳线）｜红柱扩张✅",
+   "action": "🚀 鱼头启动：60分钟趋势已起，可贴60分钟MA20试探首仓（半仓内）",
+   "m60": "60分钟12-25 11:30金叉 DIF +0.009（贴零轴），现价 14.840 > 60分钟MA20 14.822｜⚠️缩量待确认（金叉后无放量阳线）｜红柱扩张✅",
+   "ma20": 14.783,
+   "ma10": 14.78,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.075 vs DEA +0.071）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 14.84 vs MA20 14.783（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": true,
+     "detail": "12-21金叉（前日K 23<35），当前 K 52 D 46 J 63"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 14.0 vs 前40日低点 13.37"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 25.2）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF +0.075 DEA +0.071，柱 +0.008（前3柱 +0.009/+0.014/+0.040）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 53 → 今 63（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.060 vs 实体 0.070，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 14.84 vs MA10 14.780"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 15.35 低 14.0，现回撤 38%"
+    }
+   ],
+   "six": "2/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 14.660｜触发✗CCI -6｜R1✓ R2✗ R3✓ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": true
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 15.04,
+    "pb": 1.26,
+    "mcap": 485.16,
+    "roe": 8.4,
+    "fscore": 27,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600392",
+   "name": "盛和资源",
+   "sector": "有色",
+   "close": 15.65,
+   "chg": 9.98,
+   "stage": "B",
+   "stageName": "B_上车临近",
+   "score": 95,
+   "entry": "4/5",
+   "j": 86.8,
+   "amt20": "9.23亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、KDJ低位金叉、higher_low、放量阳线",
+   "action": "⭐ 观察池置顶：每日核对",
+   "m60": "60分钟未确认鱼头：金叉位置偏高（鱼身非鱼头）",
+   "ma20": 14.638,
+   "ma10": 14.466,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.092 vs DEA -0.251）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 15.65 vs MA20 14.638（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": true,
+     "detail": "12-21金叉（前日K 31<35），当前 K 63 D 51 J 87"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 13.41 vs 前40日低点 12.52"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 99.9）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.092 DEA -0.251，柱 +0.319（前3柱 +0.169/+0.213/+0.217）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 43 → 今 87（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.000 vs 实体 0.880，量比 1.6"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 15.65 vs MA10 14.466"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 16.77 低 13.41，现回撤 33%"
+    }
+   ],
+   "six": "3/5",
+   "sixGrade": "接近",
+   "sixDetail": "前置✗MA60 15.606｜触发✗CCI 269｜R1✓ R2✗ R3✓ R4✗ R5✓（量比1.6）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": true
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 23.3,
+    "pb": 2.15,
+    "mcap": 274.32,
+    "roe": 9.2,
+    "fscore": 25,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000997",
+   "name": "新 大 陆",
+   "sector": "科技",
+   "close": 19.02,
+   "chg": -0.68,
+   "stage": "B",
+   "stageName": "B_上车临近",
+   "score": 75,
+   "entry": "3/5",
+   "j": 62.3,
+   "amt20": "4.07亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low、放量阳线",
+   "action": "⭐ 观察池置顶：每日核对",
+   "m60": "60分钟未确认鱼头：金叉位置偏高（鱼身非鱼头）",
+   "ma20": 18.109,
+   "ma10": 18.726,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.529 vs DEA +0.446）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 19.02 vs MA20 18.109（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 67 D 69 J 62"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 15.92 vs 前40日低点 14.71"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 84.9）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.529 DEA +0.446，柱 +0.166（前3柱 +0.195/+0.186/+0.283）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 70 → 今 62（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.450 vs 实体 0.130，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 19.02 vs MA10 18.726"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 19.6 低 15.92，现回撤 16%"
+    }
+   ],
+   "six": "3/5",
+   "sixGrade": "接近",
+   "sixDetail": "前置✓MA60 17.648｜触发✗CCI 149｜R1✗ R2✓ R3✓ R4✗ R5✓（量比1.3）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": true
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 18.81,
+    "pb": 2.43,
+    "mcap": 192.69,
+    "roe": 12.9,
+    "fscore": 28,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002600",
+   "name": "领益智造",
+   "sector": "科技",
+   "close": 11.18,
+   "chg": -3.95,
+   "stage": "B",
+   "stageName": "B_上车临近",
+   "score": 70,
+   "entry": "3/5",
+   "j": 43.2,
+   "amt20": "9.52亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low、放量阳线",
+   "action": "⭐ 观察池置顶：每日核对",
+   "m60": "60分钟未确认鱼头：无新鲜金叉（近3个交易日）",
+   "ma20": 11.062,
+   "ma10": 11.297,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.119 vs DEA +0.051）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 11.18 vs MA20 11.062（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 58 D 65 J 43"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 10.2 vs 前40日低点 9.62"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 81.0）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.119 DEA +0.051，柱 +0.136（前3柱 +0.199/+0.188/+0.236）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 69 → 今 43（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.000 vs 实体 0.440，量比 0.6"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 11.18 vs MA10 11.297"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 11.97 低 10.2，现回撤 45%"
+    }
+   ],
+   "six": "2/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 11.083｜触发✗CCI 35｜R1✗ R2✗ R3✓ R4✗ R5✓（量比1.3）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 40.39,
+    "pb": 2.82,
+    "mcap": 914.1,
+    "roe": 7.0,
+    "fscore": 24,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600366",
+   "name": "宁波韵升",
+   "sector": "有色",
+   "close": 10.52,
+   "chg": 2.63,
+   "stage": "B",
+   "stageName": "B_上车临近",
+   "score": 70,
+   "entry": "3/5",
+   "j": 87.3,
+   "amt20": "3.50亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low、放量阳线",
+   "action": "⭐ 观察池置顶：每日核对",
+   "m60": "60分钟未确认鱼头：无新鲜金叉（近3个交易日）",
+   "ma20": 9.628,
+   "ma10": 9.783,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.150 vs DEA +0.003）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 10.52 vs MA20 9.628（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 77 D 72 J 87（K>D 但金叉超5日或非低位）"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 8.81 vs 前40日低点 8.28"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 93.5）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.150 DEA +0.003，柱 +0.296（前3柱 +0.256/+0.228/+0.220）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 80 → 今 87（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.240 vs 实体 0.320，量比 1.5"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 10.52 vs MA10 9.783"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 10.76 低 8.81，现回撤 12%"
+    }
+   ],
+   "six": "2/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 9.852｜触发✗CCI 169｜R1✗ R2✗ R3✓ R4✗ R5✓（量比1.8）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 26.27,
+    "pb": 1.78,
+    "mcap": 115.62,
+    "roe": 6.8,
+    "fscore": 23,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002987",
+   "name": "京北方",
+   "sector": "科技",
+   "close": 12.47,
+   "chg": 0.73,
+   "stage": "B",
+   "stageName": "B_上车临近",
+   "score": 70,
+   "entry": "3/5",
+   "j": 81.3,
+   "amt20": "3.68亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low、放量阳线",
+   "action": "⭐ 观察池置顶：每日核对",
+   "m60": "60分钟未确认鱼头：金叉位置偏高（鱼身非鱼头）",
+   "ma20": 10.942,
+   "ma10": 11.441,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.528 vs DEA +0.336）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 12.47 vs MA20 10.942（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 75 D 72 J 81（K>D 但金叉超5日或非低位）"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 9.46 vs 前40日低点 8.63"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 100.3）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.528 DEA +0.336，柱 +0.383（前3柱 +0.365/+0.316/+0.332）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 82 → 今 81（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.450 vs 实体 0.180，量比 1.1"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 12.47 vs MA10 11.441"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 13.1 低 9.46，现回撤 17%"
+    }
+   ],
+   "six": "2/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✓MA60 10.488｜触发✗CCI 156｜R1✗ R2✗ R3✓ R4✗ R5✓（量比1.4）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 43.57,
+    "pb": 4.31,
+    "mcap": 129.74,
+    "roe": 9.9,
+    "fscore": 20,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002027",
+   "name": "分众传媒",
+   "sector": "科技",
+   "close": 5.63,
+   "chg": 0.54,
+   "stage": "B",
+   "stageName": "B_上车临近",
+   "score": 65,
+   "entry": "3/5",
+   "j": 26.2,
+   "amt20": "6.86亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low、放量阳线",
+   "action": "⭐ 观察池置顶：每日核对",
+   "m60": "60分钟未确认鱼头：金叉后动能转弱",
+   "ma20": 5.53,
+   "ma10": 5.624,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.065 vs DEA +0.067）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 5.63 vs MA20 5.530（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 43 D 51 J 26"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 5.16 vs 前40日低点 4.63"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 20.9）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF +0.065 DEA +0.067，柱 -0.002（前3柱 +0.000/+0.008/+0.013）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 22 → 今 26（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.020 vs 实体 0.020，量比 0.3"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 5.63 vs MA10 5.624"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 5.78 低 5.16，现回撤 24%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✓MA60 5.358｜触发✗CCI 25｜R1✗ R2✗ R3✓ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 25.56,
+    "pb": 5.56,
+    "mcap": 813.1,
+    "roe": 21.8,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600776",
+   "name": "东方通信",
+   "sector": "科技",
+   "close": 12.61,
+   "chg": 1.86,
+   "stage": "B",
+   "stageName": "B_上车临近",
+   "score": 65,
+   "entry": "3/5",
+   "j": 85.2,
+   "amt20": "4.46亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low、放量阳线",
+   "action": "⭐ 观察池置顶：每日核对",
+   "m60": "60分钟未确认鱼头：金叉位置偏高（鱼身非鱼头）",
+   "ma20": 11.647,
+   "ma10": 12.01,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.322 vs DEA +0.198）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 12.61 vs MA20 11.647（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 77 D 73 J 85（K>D 但金叉超5日或非低位）"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 10.45 vs 前40日低点 9.7"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 42.8）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.322 DEA +0.198，柱 +0.247（前3柱 +0.240/+0.251/+0.307）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 73 → 今 85（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.250 vs 实体 0.320，量比 0.7"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 12.61 vs MA10 12.010"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 12.86 低 10.45，现回撤 10%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 11.465｜触发✗CCI 107｜R1✗ R2✗ R3✓ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 61.97,
+    "pb": 3.99,
+    "mcap": 158.38,
+    "roe": 6.4,
+    "fscore": 19,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600850",
+   "name": "电科数字",
+   "sector": "科技",
+   "close": 15.5,
+   "chg": 2.38,
+   "stage": "B",
+   "stageName": "B_上车临近",
+   "score": 65,
+   "entry": "3/5",
+   "j": 55.5,
+   "amt20": "5.55亿",
+   "gates": "✓✓✗",
+   "detail": "站上中轨、higher_low、放量阳线",
+   "action": "⭐ 观察池置顶：每日核对",
+   "m60": "60分钟未确认鱼头：金叉位置偏高（鱼身非鱼头）",
+   "ma20": 14.454,
+   "ma10": 14.935,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.571 vs DEA +0.510）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 15.5 vs MA20 14.454（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 56 D 57 J 56"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 12.51 vs 前40日低点 10.89"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 36.8）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.571 DEA +0.510，柱 +0.122（前3柱 +0.103/+0.123/+0.316）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 39 → 今 56（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.270 vs 实体 0.120，量比 0.6"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 15.5 vs MA10 14.935"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 16.41 低 12.51，现回撤 23%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✓MA60 13.503｜触发✗CCI 83｜R1✗ R2✗ R3✓ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 64.06,
+    "pb": 2.59,
+    "mcap": 126.52,
+    "roe": 4.0,
+    "fscore": 14,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002152",
+   "name": "广电运通",
+   "sector": "科技",
+   "close": 8.97,
+   "chg": -0.11,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 65,
+   "entry": "3/5",
+   "j": 53.6,
+   "amt20": "4.56亿",
+   "gates": "✓✓✓",
+   "detail": "KDJ低位金叉、higher_low、放量阳线",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 8.979,
+   "ma10": 8.861,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.069 vs DEA +0.073）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 8.97 vs MA20 8.979（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": true,
+     "detail": "12-21金叉（前日K 18<35），当前 K 45 D 40 J 54"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 8.46 vs 前40日低点 7.66"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 29.6）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.069 DEA +0.073，柱 -0.008（前3柱 -0.013/-0.024/-0.009）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 51 → 今 54（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.060 vs 实体 0.040，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 8.97 vs MA10 8.861"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 9.94 低 8.46，现回撤 66%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✓MA60 8.720｜触发✗CCI 20｜R1✓ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": true
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 29.46,
+    "pb": 1.85,
+    "mcap": 222.76,
+    "roe": 6.3,
+    "fscore": 25,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002558",
+   "name": "巨人网络",
+   "sector": "科技",
+   "close": 18.72,
+   "chg": -2.85,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 45,
+   "entry": "2/5",
+   "j": 28.5,
+   "amt20": "7.28亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 18.943,
+   "ma10": 18.986,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.162 vs DEA -0.249）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 18.72 vs MA20 18.943（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 32 D 34 J 28"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 18.06 vs 前40日低点 17.2"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 62.3）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.162 DEA -0.249，柱 +0.173（前3柱 +0.236/+0.213/+0.186）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 34 → 今 28（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.090 vs 实体 0.470，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 18.72 vs MA10 18.986"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 20.61 低 18.06，现回撤 74%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 19.962｜触发✗CCI -28｜R1✗ R2✗ R3✗ R4✗ R5✓（量比1.6）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 11.03,
+    "pb": 2.25,
+    "mcap": 355.79,
+    "roe": 20.4,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "001257",
+   "name": "盛龙股份",
+   "sector": "有色",
+   "close": 16.84,
+   "chg": -3.38,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 45,
+   "entry": "2/5",
+   "j": 15.5,
+   "amt20": "1.28亿",
+   "gates": "✗✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 16.881,
+   "ma10": 17.072,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.021 vs DEA -0.131）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 16.84 vs MA20 16.881（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 38 D 49 J 16"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 15.64 vs 前40日低点 14.38"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 46.1）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.021 DEA -0.131，柱 +0.220（前3柱 +0.310/+0.313/+0.312）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 49 → 今 16（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.540 vs 实体 0.360，量比 0.7"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 16.84 vs MA10 17.072"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 18.09 低 15.64，现回撤 51%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 17.773｜触发✗CCI 26｜R1✗ R2✗ R3✗ R4✗ R5✓（量比2.6）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 28.3,
+    "pb": 3.86,
+    "mcap": 309.17,
+    "roe": 13.6,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000506",
+   "name": "招金黄金",
+   "sector": "有色",
+   "close": 13.85,
+   "chg": -4.09,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 45,
+   "entry": "2/5",
+   "j": 18.0,
+   "amt20": "6.56亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 14.024,
+   "ma10": 14.172,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.105 vs DEA +0.100）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 13.85 vs MA20 14.024（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "12-24金叉（前日K 30<35），当前 K 33 D 40 J 18"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 12.69 vs 前40日低点 11.51"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 108.7）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.105 DEA +0.100，柱 +0.011（前3柱 +0.077/+0.052/+0.107）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 44 → 今 18（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.110 vs 实体 0.370，量比 0.7"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 13.85 vs MA10 14.172"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 15.3 低 12.69，现回撤 56%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 14.152｜触发✗CCI -92｜R1✗ R2✗ R3✗ R4✗ R5✓（量比1.7）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 41.33,
+    "pb": 14.33,
+    "mcap": 128.67,
+    "roe": 34.7,
+    "fscore": 23,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "603993",
+   "name": "洛阳钼业",
+   "sector": "有色",
+   "close": 12.38,
+   "chg": -1.12,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 40,
+   "entry": "2/5",
+   "j": 34.6,
+   "amt20": "15.79亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 12.5,
+   "ma10": 12.478,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.158 vs DEA -0.228）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 12.38 vs MA20 12.500（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 49 D 57 J 35"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 12.08 vs 前40日低点 11.26"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 61.7）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.158 DEA -0.228，柱 +0.140（前3柱 +0.169/+0.181/+0.202）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 55 → 今 35（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.210 vs 实体 0.060，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 12.38 vs MA10 12.478"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 12.85 低 12.08，现回撤 61%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 13.573｜触发✗CCI -11｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 8.81,
+    "pb": 2.8,
+    "mcap": 2648.62,
+    "roe": 31.8,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002155",
+   "name": "湖南黄金",
+   "sector": "有色",
+   "close": 17.42,
+   "chg": -2.08,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 40,
+   "entry": "2/5",
+   "j": 2.2,
+   "amt20": "6.11亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 17.91,
+   "ma10": 17.929,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.256 vs DEA -0.292）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 17.42 vs MA20 17.910（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 28 D 41 J 2"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 17.18 vs 前40日低点 16.26"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 58.2）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.256 DEA -0.292，柱 +0.073（前3柱 +0.133/+0.152/+0.245）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 19 → 今 2（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.260 vs 实体 0.220，量比 0.6"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 17.42 vs MA10 17.929"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 18.7 低 17.18，现回撤 84%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 19.261｜触发✗CCI -108｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 16.8,
+    "pb": 3.09,
+    "mcap": 272.21,
+    "roe": 18.4,
+    "fscore": 28,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600961",
+   "name": "株冶集团",
+   "sector": "有色",
+   "close": 15.5,
+   "chg": -1.27,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 40,
+   "entry": "2/5",
+   "j": 8.7,
+   "amt20": "4.48亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 16.113,
+   "ma10": 16.012,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.272 vs DEA -0.288）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 15.5 vs MA20 16.113（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 22 D 29 J 9"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 14.86 vs 前40日低点 13.58"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 59.5）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.272 DEA -0.288，柱 +0.033（前3柱 +0.085/+0.129/+0.226）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 8 → 今 9（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.440 vs 实体 0.180，量比 0.8"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 15.5 vs MA10 16.012"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 17.23 低 14.86，现回撤 73%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 17.474｜触发✓CCI -121｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 6.41,
+    "pb": 2.71,
+    "mcap": 166.3,
+    "roe": 42.3,
+    "fscore": 28,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "603876",
+   "name": "鼎胜新材",
+   "sector": "有色",
+   "close": 11.68,
+   "chg": 1.39,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 40,
+   "entry": "2/5",
+   "j": 17.6,
+   "amt20": "1.94亿",
+   "gates": "✗✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 11.757,
+   "ma10": 11.79,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.310 vs DEA -0.418）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 11.68 vs MA20 11.757（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 38 D 48 J 18"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 11.1 vs 前40日低点 10.58"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 35.0）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.310 DEA -0.418，柱 +0.217（前3柱 +0.233/+0.285/+0.345）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 20 → 今 18（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.070 vs 实体 0.180，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 11.68 vs MA10 11.790"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 12.51 低 11.1，现回撤 59%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 13.418｜触发✗CCI -27｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 11.85,
+    "pb": 1.38,
+    "mcap": 108.54,
+    "roe": 11.6,
+    "fscore": 26,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002240",
+   "name": "盛新锂能",
+   "sector": "有色",
+   "close": 17.82,
+   "chg": -0.06,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 40,
+   "entry": "2/5",
+   "j": -3.6,
+   "amt20": "5.48亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 17.985,
+   "ma10": 18.272,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.157 vs DEA -0.261）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 17.82 vs MA20 17.985（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 28 D 44 J -4"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 16.67 vs 前40日低点 15.56"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 25.4）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.157 DEA -0.261，柱 +0.210（前3柱 +0.286/+0.391/+0.509）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 7 → 今 -4（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.310 vs 实体 0.010，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 17.82 vs MA10 18.272"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 19.5 低 16.67，现回撤 59%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 19.429｜触发✗CCI -39｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 14.88,
+    "pb": 1.42,
+    "mcap": 163.11,
+    "roe": 9.5,
+    "fscore": 25,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600459",
+   "name": "贵研铂业",
+   "sector": "有色",
+   "close": 14.79,
+   "chg": -0.74,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 40,
+   "entry": "2/5",
+   "j": 26.8,
+   "amt20": "1.54亿",
+   "gates": "✗✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 15.013,
+   "ma10": 14.949,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.193 vs DEA -0.239）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 14.79 vs MA20 15.013（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 37 D 42 J 27"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 14.47 vs 前40日低点 13.58"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 72.5）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.193 DEA -0.239，柱 +0.093（前3柱 +0.114/+0.124/+0.170）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 32 → 今 27（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.330 vs 实体 0.060，量比 0.8"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 14.79 vs MA10 14.949"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 15.76 低 14.47，现回撤 75%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 15.888｜触发✓CCI -60｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 18.37,
+    "pb": 1.33,
+    "mcap": 121.75,
+    "roe": 7.2,
+    "fscore": 23,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002378",
+   "name": "章源钨业",
+   "sector": "有色",
+   "close": 15.16,
+   "chg": -0.92,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 25,
+   "entry": "1/5",
+   "j": 10.6,
+   "amt20": "4.65亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 15.928,
+   "ma10": 15.788,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.310 vs DEA -0.371）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 15.16 vs MA20 15.928（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 36 D 48 J 11"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 14.92 vs 前40日低点 14.58"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.310 DEA -0.371，柱 +0.122（前3柱 +0.229/+0.364/+0.304）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 36 → 今 11（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.610 vs 实体 0.180，量比 0.8"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 15.16 vs MA10 15.788"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 18.08 低 14.92，现回撤 92%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 17.241｜触发✗CCI -113｜R1✗ R2✗ R3✗ R4✗ R5✓（量比2.9）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 22.18,
+    "pb": 6.24,
+    "mcap": 182.13,
+    "roe": 28.1,
+    "fscore": 28,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002532",
+   "name": "天山铝业",
+   "sector": "有色",
+   "close": 9.88,
+   "chg": -1.59,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 20,
+   "entry": "1/5",
+   "j": 6.0,
+   "amt20": "5.30亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 10.133,
+   "ma10": 10.187,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.125 vs DEA -0.157）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 9.88 vs MA20 10.133（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 43 D 61 J 6"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 9.74 vs 前40日低点 9.414"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.125 DEA -0.157，柱 +0.063（前3柱 +0.113/+0.156/+0.175）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 40 → 今 6（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.010 vs 实体 0.200，量比 0.7"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 9.88 vs MA10 10.187"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 10.47 低 9.74，现回撤 81%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 10.801｜触发✗CCI -139｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 5.79,
+    "pb": 1.46,
+    "mcap": 457.32,
+    "roe": 25.2,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000630",
+   "name": "铜陵有色",
+   "sector": "有色",
+   "close": 4.32,
+   "chg": -0.92,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 20,
+   "entry": "1/5",
+   "j": -8.0,
+   "amt20": "5.05亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 4.424,
+   "ma10": 4.42,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.075 vs DEA -0.089）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 4.32 vs MA20 4.424（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 24 D 39 J -8"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 4.28 vs 前40日低点 4.1"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.075 DEA -0.089，柱 +0.027（前3柱 +0.039/+0.049/+0.061）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 6 → 今 -8（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.050 vs 实体 0.030，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 4.32 vs MA10 4.420"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 4.56 低 4.28，现回撤 86%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 4.790｜触发✗CCI -158｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 10.18,
+    "pb": 1.48,
+    "mcap": 579.29,
+    "roe": 14.5,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600497",
+   "name": "驰宏锌锗",
+   "sector": "有色",
+   "close": 6.66,
+   "chg": -0.45,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 20,
+   "entry": "1/5",
+   "j": -3.6,
+   "amt20": "3.85亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 6.829,
+   "ma10": 6.82,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.115 vs DEA -0.132）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 6.66 vs MA20 6.829（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 25 D 40 J -4"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 6.56 vs 前40日低点 6.23"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.115 DEA -0.132，柱 +0.034（前3柱 +0.049/+0.068/+0.097）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 1 → 今 -4（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.140 vs 实体 0.040，量比 0.8"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 6.66 vs MA10 6.820"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 7.05 低 6.56，现回撤 80%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 7.364｜触发✓CCI -128｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 16.68,
+    "pb": 1.84,
+    "mcap": 335.69,
+    "roe": 11.0,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600711",
+   "name": "盛屯矿业",
+   "sector": "有色",
+   "close": 7.79,
+   "chg": -0.38,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 20,
+   "entry": "1/5",
+   "j": 10.8,
+   "amt20": "4.94亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 7.87,
+   "ma10": 7.891,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.060 vs DEA -0.087）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 7.79 vs MA20 7.870（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 29 D 38 J 11"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 7.46 vs 前40日低点 6.98"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.060 DEA -0.087，柱 +0.055（前3柱 +0.075/+0.097/+0.117）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 12 → 今 11（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.110 vs 实体 0.050，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 7.79 vs MA10 7.891"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 8.23 低 7.46，现回撤 57%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 8.394｜触发✗CCI -96｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 9.49,
+    "pb": 1.33,
+    "mcap": 240.76,
+    "roe": 14.0,
+    "fscore": 28,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000878",
+   "name": "云南铜业",
+   "sector": "有色",
+   "close": 12.29,
+   "chg": -0.65,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 20,
+   "entry": "1/5",
+   "j": 1.5,
+   "amt20": "2.93亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 12.563,
+   "ma10": 12.564,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.177 vs DEA -0.201）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 12.29 vs MA20 12.563（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 29 D 42 J 2"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 12.02 vs 前40日低点 11.72"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.177 DEA -0.201，柱 +0.049（前3柱 +0.076/+0.103/+0.150）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 5 → 今 2（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.210 vs 实体 0.040，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 12.29 vs MA10 12.564"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 12.89 低 12.02，现回撤 69%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 13.459｜触发✗CCI -137｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 13.91,
+    "pb": 1.55,
+    "mcap": 298.06,
+    "roe": 11.1,
+    "fscore": 28,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000737",
+   "name": "北方铜业",
+   "sector": "有色",
+   "close": 9.2,
+   "chg": -1.29,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 20,
+   "entry": "1/5",
+   "j": -9.6,
+   "amt20": "2.53亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 9.582,
+   "ma10": 9.501,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.217 vs DEA -0.237）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 9.2 vs MA20 9.582（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 16 D 29 J -10"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 9.2 vs 前40日低点 8.86"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.217 DEA -0.237，柱 +0.039（前3柱 +0.069/+0.093/+0.135）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 2 → 今 -10（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.130 vs 实体 0.080，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 9.2 vs MA10 9.501"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 10.0 低 9.2，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 10.582｜触发✓CCI -179｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 9.87,
+    "pb": 2.13,
+    "mcap": 175.23,
+    "roe": 21.6,
+    "fscore": 28,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000060",
+   "name": "中金岭南",
+   "sector": "有色",
+   "close": 4.54,
+   "chg": -0.87,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 20,
+   "entry": "1/5",
+   "j": -7.9,
+   "amt20": "2.29亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 4.676,
+   "ma10": 4.663,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.077 vs DEA -0.084）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 4.54 vs MA20 4.676（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 23 D 38 J -8"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 4.53 vs 前40日低点 4.39"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.077 DEA -0.084，柱 +0.014（前3柱 +0.027/+0.039/+0.053）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 4 → 今 -8（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.080 vs 实体 0.030，量比 0.6"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 4.54 vs MA10 4.663"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 4.8 低 4.53，现回撤 96%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 5.002｜触发✓CCI -178｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 14.93,
+    "pb": 0.98,
+    "mcap": 201.63,
+    "roe": 6.6,
+    "fscore": 25,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002167",
+   "name": "东方锆业",
+   "sector": "有色",
+   "close": 11.31,
+   "chg": -0.62,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 20,
+   "entry": "1/5",
+   "j": 15.0,
+   "amt20": "3.15亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 11.752,
+   "ma10": 11.684,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.249 vs DEA -0.279）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 11.31 vs MA20 11.752（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 38 D 50 J 15"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 11.08 vs 前40日低点 10.46"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.249 DEA -0.279，柱 +0.060（前3柱 +0.100/+0.150/+0.210）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 26 → 今 15（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.360 vs 实体 0.020，量比 0.8"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 11.31 vs MA10 11.684"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 12.58 低 11.08，现回撤 85%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 12.757｜触发✓CCI -116｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 48.49,
+    "pb": 4.57,
+    "mcap": 87.62,
+    "roe": 9.4,
+    "fscore": 20,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "601020",
+   "name": "华钰矿业",
+   "sector": "有色",
+   "close": 11.37,
+   "chg": -2.07,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 20,
+   "entry": "1/5",
+   "j": -7.1,
+   "amt20": "2.47亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 11.954,
+   "ma10": 11.866,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.427 vs DEA -0.503）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 11.37 vs MA20 11.954（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 21 D 36 J -7"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 11.35 vs 前40日低点 10.51"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.427 DEA -0.503，柱 +0.152（前3柱 +0.210/+0.250/+0.317）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 9 → 今 -7（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.460 vs 实体 0.230，量比 0.8"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 11.37 vs MA10 11.866"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 12.83 低 11.35，现回撤 99%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 14.034｜触发✓CCI -159｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 45.58,
+    "pb": 2.15,
+    "mcap": 93.23,
+    "roe": 4.7,
+    "fscore": 17,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002517",
+   "name": "恺英网络",
+   "sector": "科技",
+   "close": 15.79,
+   "chg": -0.63,
+   "stage": "C",
+   "stageName": "C_趋势中",
+   "score": 55,
+   "entry": "2/5",
+   "j": 76.6,
+   "amt20": "5.08亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low",
+   "action": "持有者拿住，未上车不追",
+   "m60": "",
+   "ma20": 14.999,
+   "ma10": 15.403,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.228 vs DEA +0.067）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 15.79 vs MA20 14.999（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 72 D 70 J 77（K>D 但金叉超5日或非低位）"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 13.801 vs 前40日低点 12.781"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.228 DEA +0.067，柱 +0.323（前3柱 +0.357/+0.361/+0.295）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 85 → 今 77（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.150 vs 实体 0.110，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 15.79 vs MA10 15.403"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 16.27 低 13.801，现回撤 19%"
+    }
+   ],
+   "six": "3/5",
+   "sixGrade": "接近",
+   "sixDetail": "前置✓MA60 15.244｜触发✗CCI 104｜R1✗ R2✓ R3✓ R4✗ R5✓（量比1.6）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": true
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 14.12,
+    "pb": 3.09,
+    "mcap": 337.34,
+    "roe": 21.9,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "601958",
+   "name": "金钼股份",
+   "sector": "有色",
+   "close": 17.23,
+   "chg": -1.26,
+   "stage": "C",
+   "stageName": "C_趋势中",
+   "score": 50,
+   "entry": "2/5",
+   "j": 70.6,
+   "amt20": "5.44亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low",
+   "action": "持有者拿住，未上车不追",
+   "m60": "",
+   "ma20": 16.334,
+   "ma10": 16.614,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.219 vs DEA +0.008）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 17.23 vs MA20 16.334（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 70 D 70 J 71（K>D 但金叉超5日或非低位）"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 15.36 vs 前40日低点 14.47"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.219 DEA +0.008，柱 +0.423（前3柱 +0.459/+0.435/+0.367）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 80 → 今 71（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.380 vs 实体 0.180，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 17.23 vs MA10 16.614"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 18.17 低 15.36，现回撤 33%"
+    }
+   ],
+   "six": "2/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 16.798｜触发✗CCI 119｜R1✗ R2✗ R3✓ R4✗ R5✓（量比1.8）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 14.39,
+    "pb": 2.69,
+    "mcap": 555.94,
+    "roe": 18.7,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002555",
+   "name": "三七互娱",
+   "sector": "科技",
+   "close": 14.64,
+   "chg": -1.55,
+   "stage": "C",
+   "stageName": "C_趋势中",
+   "score": 45,
+   "entry": "2/5",
+   "j": 57.1,
+   "amt20": "4.69亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low",
+   "action": "持有者拿住，未上车不追",
+   "m60": "",
+   "ma20": 14.405,
+   "ma10": 14.64,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.038 vs DEA -0.162）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 14.64 vs MA20 14.405（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 57 D 58 J 57"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 13.7 vs 前40日低点 13.32"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.038 DEA -0.162，柱 +0.249（前3柱 +0.301/+0.317/+0.296）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 74 → 今 57（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.090 vs 实体 0.260，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 14.64 vs MA10 14.640"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 15.3 低 13.7，现回撤 41%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 15.366｜触发✗CCI 50｜R1✗ R2✗ R3✓ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 15.9,
+    "pb": 2.47,
+    "mcap": 322.04,
+    "roe": 15.5,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "603000",
+   "name": "人民网",
+   "sector": "科技",
+   "close": 15.89,
+   "chg": -0.38,
+   "stage": "C",
+   "stageName": "C_趋势中",
+   "score": 45,
+   "entry": "2/5",
+   "j": 34.9,
+   "amt20": "2.54亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low",
+   "action": "持有者拿住，未上车不追",
+   "m60": "",
+   "ma20": 15.749,
+   "ma10": 15.838,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.108 vs DEA +0.052）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 15.89 vs MA20 15.749（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "12-21金叉（前日K 26<35），当前 K 40 D 42 J 35"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 14.7 vs 前40日低点 13.85"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF +0.108 DEA +0.052，柱 +0.112（前3柱 +0.148/+0.180/+0.220）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 41 → 今 35（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.260 vs 实体 0.110，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 15.89 vs MA10 15.838"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 16.94 低 14.7，现回撤 47%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 15.926｜触发✗CCI 51｜R1✗ R2✗ R3✓ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 80.4,
+    "pb": 4.66,
+    "mcap": 175.69,
+    "roe": 5.8,
+    "fscore": 19,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "601728",
+   "name": "中国电信",
+   "sector": "科技",
+   "close": 7.12,
+   "chg": 0.14,
+   "stage": "D",
+   "stageName": "D_顶部区",
+   "score": 100,
+   "entry": "4/5",
+   "j": 106.0,
+   "amt20": "6.82亿",
+   "gates": "✓✓✓",
+   "detail": "MACD金叉、站上中轨、higher_low、放量阳线",
+   "action": "执行下车清单",
+   "m60": "",
+   "ma20": 6.93,
+   "ma10": 6.99,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": true,
+     "detail": "12-22金叉 DIF +0.021（零轴上方·中继，均认可），当前 DIF +0.045 > DEA +0.027"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 7.12 vs MA20 6.930（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 92 D 85 J 106（K>D 但金叉超5日或非低位）"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 6.66 vs 前40日低点 6.13"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 24.5）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.045 DEA +0.027，柱 +0.036（前3柱 +0.028/+0.013/+0.007）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": true,
+     "detail": "J 前日 110 → 今 106（超买后拐头）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.020 vs 实体 0.040，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 7.12 vs MA10 6.990"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 7.14 低 6.66，现回撤 4%"
+    }
+   ],
+   "six": "4/5",
+   "sixGrade": "强",
+   "sixDetail": "前置✓MA60 6.859｜触发✗CCI 205｜R1✓ R2✓ R3✓ R4✓ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": true
+    },
+    {
+     "key": "SAR转红维持",
+     "on": true
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": true
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 22.77,
+    "pb": 1.4,
+    "mcap": 6515.31,
+    "roe": 6.1,
+    "fscore": 27,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002292",
+   "name": "奥飞娱乐",
+   "sector": "科技",
+   "close": 8.36,
+   "chg": -1.99,
+   "stage": "D",
+   "stageName": "D_顶部区",
+   "score": 100,
+   "entry": "4/5",
+   "j": 80.8,
+   "amt20": "3.74亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、KDJ低位金叉、higher_low、放量阳线",
+   "action": "执行下车清单",
+   "m60": "",
+   "ma20": 7.571,
+   "ma10": 7.651,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.024 vs DEA -0.194）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 8.36 vs MA20 7.571（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": true,
+     "detail": "12-21金叉（前日K 30<35），当前 K 67 D 60 J 81"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 7.1 vs 前40日低点 6.89"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 64.7）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.024 DEA -0.194，柱 +0.340（前3柱 +0.302/+0.188/+0.158）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": true,
+     "detail": "J 前日 106 → 今 81（超买后拐头）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.000 vs 实体 1.000，量比 2.2"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 8.36 vs MA10 7.651"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 9.36 低 7.1，现回撤 44%"
+    }
+   ],
+   "six": "4/5",
+   "sixGrade": "强",
+   "sixDetail": "前置✗MA60 8.361｜触发✗CCI 229｜R1✓ R2✓ R3✓ R4✗ R5✓（量比1.3）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": true
+    },
+    {
+     "key": "SAR转红维持",
+     "on": true
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 59.74,
+    "pb": 4.05,
+    "mcap": 123.62,
+    "roe": 6.8,
+    "fscore": 20,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600845",
+   "name": "宝信软件",
+   "sector": "科技",
+   "close": 18.91,
+   "chg": 0.59,
+   "stage": "D",
+   "stageName": "D_顶部区",
+   "score": 70,
+   "entry": "3/5",
+   "j": 94.9,
+   "amt20": "3.11亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low、放量阳线",
+   "action": "执行下车清单",
+   "m60": "",
+   "ma20": 16.992,
+   "ma10": 17.457,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.474 vs DEA +0.200）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 18.91 vs MA20 16.992（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 84 D 78 J 95（K>D 但金叉超5日或非低位）"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 16.03 vs 前40日低点 15.0"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 32.6）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.474 DEA +0.200，柱 +0.547（前3柱 +0.496/+0.390/+0.318）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": true,
+     "detail": "J 前日 102 → 今 95（超买后拐头）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.530 vs 实体 0.120，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 18.91 vs MA10 17.457"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 19.44 低 16.03，现回撤 16%"
+    }
+   ],
+   "six": "2/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✓MA60 16.960｜触发✗CCI 173｜R1✗ R2✗ R3✓ R4✗ R5✓（量比1.2）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 45.29,
+    "pb": 4.75,
+    "mcap": 540.43,
+    "roe": 10.5,
+    "fscore": 27,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000795",
+   "name": "英洛华",
+   "sector": "有色",
+   "close": 11.24,
+   "chg": 5.84,
+   "stage": "D",
+   "stageName": "D_顶部区",
+   "score": 70,
+   "entry": "3/5",
+   "j": 97.9,
+   "amt20": "4.21亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low、放量阳线",
+   "action": "执行下车清单",
+   "m60": "",
+   "ma20": 8.405,
+   "ma10": 8.935,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.565 vs DEA +0.193）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 11.24 vs MA20 8.405（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 90 D 86 J 98（K>D 但金叉超5日或非低位）"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 7.54 vs 前40日低点 7.16"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 124.2）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.565 DEA +0.193，柱 +0.744（前3柱 +0.599/+0.441/+0.259）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": true,
+     "detail": "J 前日 104 → 今 98（超买后拐头）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.440 vs 实体 0.680，量比 1.9"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 11.24 vs MA10 8.935"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 11.68 低 7.54，现回撤 11%"
+    }
+   ],
+   "six": "2/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✓MA60 8.264｜触发✗CCI 198｜R1✗ R2✗ R3✓ R4✗ R5✓（量比3.9）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 49.78,
+    "pb": 4.71,
+    "mcap": 125.47,
+    "roe": 9.5,
+    "fscore": 20,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "601858",
+   "name": "中国科传",
+   "sector": "科技",
+   "close": 17.44,
+   "chg": 1.04,
+   "stage": "D",
+   "stageName": "D_顶部区",
+   "score": 70,
+   "entry": "3/5",
+   "j": 26.1,
+   "amt20": "1.28亿",
+   "gates": "✗✓✓",
+   "detail": "站上中轨、higher_low、放量阳线",
+   "action": "执行下车清单",
+   "m60": "",
+   "ma20": 17.124,
+   "ma10": 17.215,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.288 vs DEA -0.463）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 17.44 vs MA20 17.124（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 40 D 47 J 26"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 16.08 vs 前40日低点 15.2"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 82.2）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.288 DEA -0.463，柱 +0.349（前3柱 +0.337/+0.340/+0.425）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 29 → 今 26（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": true,
+     "detail": "上影 1.110 vs 实体 0.440，量比 3.1"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 17.44 vs MA10 17.215"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 18.99 低 16.08，现回撤 53%"
+    }
+   ],
+   "six": "2/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 19.603｜触发✗CCI 188｜R1✗ R2✗ R3✓ R4✗ R5✓（量比1.3）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 30.49,
+    "pb": 2.42,
+    "mcap": 137.86,
+    "roe": 7.9,
+    "fscore": 20,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600489",
+   "name": "中金黄金",
+   "sector": "有色",
+   "close": 19.18,
+   "chg": -1.79,
+   "stage": "D",
+   "stageName": "D_顶部区",
+   "score": 65,
+   "entry": "3/5",
+   "j": 51.3,
+   "amt20": "10.58亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low、放量阳线",
+   "action": "执行下车清单",
+   "m60": "",
+   "ma20": 18.778,
+   "ma10": 19.256,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.107 vs DEA -0.020）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 19.18 vs MA20 18.778（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 64 D 70 J 51"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 17.25 vs 前40日低点 16.15"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 67.1）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF +0.107 DEA -0.020，柱 +0.254（前3柱 +0.321/+0.333/+0.412）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 70 → 今 51（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.190 vs 实体 0.210，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 19.18 vs MA10 19.256"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 19.75 低 17.25，现回撤 23%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 19.624｜触发✗CCI 51｜R1✗ R2✗ R3✓ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 13.39,
+    "pb": 2.75,
+    "mcap": 929.71,
+    "roe": 20.5,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000969",
+   "name": "安泰科技",
+   "sector": "有色",
+   "close": 15.17,
+   "chg": -1.17,
+   "stage": "D",
+   "stageName": "D_顶部区",
+   "score": 65,
+   "entry": "3/5",
+   "j": 19.4,
+   "amt20": "3.26亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low、放量阳线",
+   "action": "执行下车清单",
+   "m60": "",
+   "ma20": 14.963,
+   "ma10": 15.322,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.244 vs DEA +0.201）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 15.17 vs MA20 14.963（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 46 D 59 J 19"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 13.65 vs 前40日低点 12.5"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 38.5）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF +0.244 DEA +0.201，柱 +0.085（前3柱 +0.149/+0.196/+0.277）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 36 → 今 19（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.280 vs 实体 0.170，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 15.17 vs MA10 15.322"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 16.1 低 13.65，现回撤 38%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 14.778｜触发✗CCI 21｜R1✗ R2✗ R3✓ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 35.0,
+    "pb": 2.67,
+    "mcap": 159.32,
+    "roe": 7.6,
+    "fscore": 22,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000676",
+   "name": "智度股份",
+   "sector": "科技",
+   "close": 6.64,
+   "chg": -3.63,
+   "stage": "D",
+   "stageName": "D_顶部区",
+   "score": 50,
+   "entry": "2/5",
+   "j": 64.7,
+   "amt20": "5.15亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low",
+   "action": "执行下车清单",
+   "m60": "",
+   "ma20": 6.604,
+   "ma10": 6.715,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.107 vs DEA +0.063）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 6.64 vs MA20 6.604（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 70 D 72 J 65"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 6.0 vs 前40日低点 5.53"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF +0.107 DEA +0.063，柱 +0.089（前3柱 +0.142/+0.162/+0.169）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 87 → 今 65（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.070 vs 实体 0.190，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 6.64 vs MA10 6.715"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 7.2 低 6.0，现回撤 47%"
+    }
+   ],
+   "six": "2/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✓MA60 6.533｜触发✗CCI 27｜R1✗ R2✗ R3✓ R4✓ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": true
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 32.32,
+    "pb": 1.91,
+    "mcap": 85.26,
+    "roe": 5.9,
+    "fscore": 20,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000688",
+   "name": "国城矿业",
+   "sector": "有色",
+   "close": 18.73,
+   "chg": -1.37,
+   "stage": "D",
+   "stageName": "D_顶部区",
+   "score": 45,
+   "entry": "2/5",
+   "j": 49.5,
+   "amt20": "3.53亿",
+   "gates": "✓✓✓",
+   "detail": "站上中轨、higher_low",
+   "action": "执行下车清单",
+   "m60": "",
+   "ma20": 18.175,
+   "ma10": 18.755,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.061 vs DEA -0.165）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 18.73 vs MA20 18.175（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 60 D 66 J 50"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 16.61 vs 前40日低点 15.68"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF +0.061 DEA -0.165，柱 +0.451（前3柱 +0.543/+0.596/+0.638）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 64 → 今 50（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.400 vs 实体 0.120，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 18.73 vs MA10 18.755"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 19.98 低 16.61，现回撤 37%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 19.661｜触发✗CCI 50｜R1✗ R2✗ R3✓ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 14.32,
+    "pb": 8.51,
+    "mcap": 221.96,
+    "roe": 59.4,
+    "fscore": 28,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600050",
+   "name": "中国联通",
+   "sector": "科技",
+   "close": 4.25,
+   "chg": 0.24,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 90,
+   "entry": "4/5",
+   "j": 111.8,
+   "amt20": "6.65亿",
+   "gates": "✓✓✓",
+   "detail": "MACD金叉、KDJ低位金叉、higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 4.275,
+   "ma10": 4.21,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": true,
+     "detail": "12-25金叉 DIF -0.046（零轴下方·底部，均认可），当前 DIF -0.046 > DEA -0.046"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 4.25 vs MA20 4.275（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": true,
+     "detail": "12-21金叉（前日K 12<35），当前 K 68 D 46 J 112"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 4.14 vs 前40日低点 4.09"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 22.0）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.046 DEA -0.046，柱 +0.002（前3柱 -0.007/-0.017/-0.026）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 98 → 今 112（超买后拐头）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.010 vs 实体 0.020，量比 0.3"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 4.25 vs MA10 4.210"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 4.49 低 4.14，现回撤 69%"
+    }
+   ],
+   "six": "2/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✓MA60 4.350｜触发✓CCI 23｜R1✓ R2✗ R3✗ R4✓ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": true
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": true
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 21.58,
+    "pb": 0.77,
+    "mcap": 1328.74,
+    "roe": 3.6,
+    "fscore": 24,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002922",
+   "name": "伊戈尔",
+   "sector": "科技",
+   "close": 19.3,
+   "chg": -3.84,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 50,
+   "entry": "2/5",
+   "j": 5.4,
+   "amt20": "3.08亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 19.873,
+   "ma10": 20.093,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.012 vs DEA -0.006）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 19.3 vs MA20 19.873（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 33 D 47 J 5"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 18.51 vs 前40日低点 16.98"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 133.0）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.012 DEA -0.006，柱 -0.010（前3柱 +0.094/+0.095/+0.253）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 31 → 今 5（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.180 vs 实体 0.470，量比 0.6"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 19.3 vs MA10 20.093"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 21.29 低 18.51，现回撤 72%"
+    }
+   ],
+   "six": "2/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 19.912｜触发✗CCI -59｜R1✗ R2✓ R3✗ R4✗ R5✓（量比2.1）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": true
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ],
+   "fund": {
+    "pe": 36.65,
+    "pb": 2.15,
+    "mcap": 81.56,
+    "roe": 5.9,
+    "fscore": 20,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600219",
+   "name": "南山铝业",
+   "sector": "有色",
+   "close": 4.16,
+   "chg": -0.72,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 40,
+   "entry": "2/5",
+   "j": 11.3,
+   "amt20": "3.42亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 4.199,
+   "ma10": 4.201,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "12-24金叉 DIF -0.015（零轴下方·底部，均认可），当前 DIF -0.017 < DEA -0.016"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 4.16 vs MA20 4.199（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 25 D 31 J 11"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 4.08 vs 前40日低点 4.05"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 66.5）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.017 DEA -0.016，柱 -0.002（前3柱 +0.000/-0.001/+0.000）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 13 → 今 11（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.030 vs 实体 0.010，量比 0.3"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 4.16 vs MA10 4.201"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 4.31 低 4.08，现回撤 65%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 4.273｜触发✗CCI -73｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 10.9,
+    "pb": 1.0,
+    "mcap": 472.69,
+    "roe": 9.2,
+    "fscore": 27,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002716",
+   "name": "湖南白银",
+   "sector": "有色",
+   "close": 6.61,
+   "chg": -2.36,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 40,
+   "entry": "2/5",
+   "j": -2.3,
+   "amt20": "6.82亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 6.952,
+   "ma10": 6.856,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.130 vs DEA -0.123）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 6.61 vs MA20 6.952（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 21 D 33 J -2"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 6.6 vs 前40日低点 6.21"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 65.5）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.130 DEA -0.123，柱 -0.014（前3柱 +0.007/+0.010/+0.045）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 15 → 今 -2（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.060 vs 实体 0.120，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 6.61 vs MA10 6.856"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 7.42 低 6.6，现回撤 99%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 7.352｜触发✓CCI -141｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 37.18,
+    "pb": 4.43,
+    "mcap": 186.61,
+    "roe": 11.9,
+    "fscore": 25,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "601609",
+   "name": "金田股份",
+   "sector": "有色",
+   "close": 8.64,
+   "chg": -2.48,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 40,
+   "entry": "2/5",
+   "j": -10.6,
+   "amt20": "2.48亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 9.047,
+   "ma10": 9.079,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.038 vs DEA -0.017）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 8.64 vs MA20 9.047（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 22 D 39 J -11"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 8.4 vs 前40日低点 7.48"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 62.6）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.038 DEA -0.017，柱 -0.041（前3柱 +0.009/+0.042/+0.120）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 5 → 今 -11（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.120 vs 实体 0.210，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 8.64 vs MA10 9.079"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 9.58 低 8.4，现回撤 80%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 9.324｜触发✓CCI -144｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 17.61,
+    "pb": 1.46,
+    "mcap": 154.48,
+    "roe": 8.3,
+    "fscore": 25,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002491",
+   "name": "通鼎互联",
+   "sector": "科技",
+   "close": 11.34,
+   "chg": -5.18,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 40,
+   "entry": "2/5",
+   "j": -8.1,
+   "amt20": "11.75亿",
+   "gates": "✓✓✗",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 13.143,
+   "ma10": 12.713,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.467 vs DEA -0.369）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 11.34 vs MA20 13.143（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "12-21金叉（前日K 32<35），当前 K 15 D 27 J -8"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 11.33 vs 前40日低点 11.14"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 39.5）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.467 DEA -0.369，柱 -0.196（前3柱 -0.066/+0.032/+0.215）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 2 → 今 -8（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.000 vs 实体 0.850，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 11.34 vs MA10 12.713"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 14.99 低 11.33，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 14.499｜触发✓CCI -199｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 47.73,
+    "pb": 5.07,
+    "mcap": 139.48,
+    "roe": 10.6,
+    "fscore": 23,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "603005",
+   "name": "晶方科技",
+   "sector": "科技",
+   "close": 19.69,
+   "chg": -2.28,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 40,
+   "entry": "2/5",
+   "j": -1.6,
+   "amt20": "4.82亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 21.119,
+   "ma10": 20.568,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.435 vs DEA -0.352）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 19.69 vs MA20 21.119（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 14 D 22 J -2"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 19.67 vs 前40日低点 18.6"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 63.9）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.435 DEA -0.352，柱 -0.166（前3柱 -0.105/-0.083/+0.029）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 10 → 今 -2（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.280 vs 实体 0.450，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 19.69 vs MA10 20.568"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 22.8 低 19.67，现回撤 99%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 21.919｜触发✓CCI -155｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 42.9,
+    "pb": 2.72,
+    "mcap": 128.41,
+    "roe": 6.3,
+    "fscore": 20,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002402",
+   "name": "和而泰",
+   "sector": "科技",
+   "close": 14.64,
+   "chg": -4.0,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 40,
+   "entry": "2/5",
+   "j": -9.2,
+   "amt20": "3.72亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 15.378,
+   "ma10": 15.358,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.146 vs DEA -0.130）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 14.64 vs MA20 15.378（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 28 D 46 J -9"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 14.35 vs 前40日低点 13.75"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 61.3）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.146 DEA -0.130，柱 -0.032（前3柱 +0.066/+0.096/+0.188）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 11 → 今 -9（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.030 vs 实体 0.570，量比 0.7"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 14.64 vs MA10 15.358"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 16.06 低 14.35，现回撤 83%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 15.952｜触发✗CCI -199｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 43.41,
+    "pb": 2.17,
+    "mcap": 135.18,
+    "roe": 5.0,
+    "fscore": 20,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "605577",
+   "name": "龙版传媒",
+   "sector": "科技",
+   "close": 14.91,
+   "chg": -9.96,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 40,
+   "entry": "2/5",
+   "j": 3.3,
+   "amt20": "6.18亿",
+   "gates": "✓✓✗",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 17.59,
+   "ma10": 16.724,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.305 vs DEA +0.041）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 14.91 vs MA20 17.590（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 16 D 23 J 3"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 14.9 vs 前40日低点 11.7"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 60.4）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.305 DEA +0.041，柱 -0.692（前3柱 -0.545/-0.605/-0.603）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 21 → 今 3（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.100 vs 实体 1.190，量比 0.8"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 14.91 vs MA10 16.724"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 21.8 低 14.9，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✓MA60 16.520｜触发✓CCI -132｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 33.94,
+    "pb": 1.62,
+    "mcap": 66.27,
+    "roe": 4.8,
+    "fscore": 15,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600601",
+   "name": "方正科技",
+   "sector": "科技",
+   "close": 8.07,
+   "chg": -1.34,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -9.6,
+   "amt20": "20.17亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 8.922,
+   "ma10": 8.662,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.241 vs DEA -0.183）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 8.07 vs MA20 8.922（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 10 D 20 J -10"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 8.06 vs 前40日低点 7.62"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.241 DEA -0.183，柱 -0.118（前3柱 -0.081/-0.032/+0.052）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 -5 → 今 -10（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.130 vs 实体 0.090，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 8.07 vs MA10 8.662"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 10.6 低 8.06，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 9.593｜触发✓CCI -164｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 26.57,
+    "pb": 4.56,
+    "mcap": 357.31,
+    "roe": 17.2,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "601600",
+   "name": "中国铝业",
+   "sector": "有色",
+   "close": 7.51,
+   "chg": -0.92,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -1.7,
+   "amt20": "9.37亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 7.764,
+   "ma10": 7.742,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.103 vs DEA -0.101）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 7.51 vs MA20 7.764（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 23 D 35 J -2"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 7.48 vs 前40日低点 7.39"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.103 DEA -0.101，柱 -0.004（前3柱 +0.020/+0.045/+0.052）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 9 → 今 -2（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.100 vs 实体 0.020，量比 0.6"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 7.51 vs MA10 7.742"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 7.95 低 7.48，现回撤 94%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 8.152｜触发✗CCI -221｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 6.53,
+    "pb": 1.5,
+    "mcap": 1288.32,
+    "roe": 23.0,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002602",
+   "name": "世纪华通",
+   "sector": "科技",
+   "close": 10.24,
+   "chg": -3.21,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -5.5,
+   "amt20": "8.41亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 10.863,
+   "ma10": 10.761,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.220 vs DEA -0.205）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 10.24 vs MA20 10.863（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 15 D 25 J -6"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 10.23 vs 前40日低点 10.2"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.220 DEA -0.205，柱 -0.030（前3柱 +0.026/+0.050/+0.043）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 5 → 今 -6（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.010 vs 实体 0.310，量比 0.6"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 10.24 vs MA10 10.761"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 11.8 低 10.23，现回撤 99%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 11.607｜触发✓CCI -148｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 9.95,
+    "pb": 2.13,
+    "mcap": 754.76,
+    "roe": 21.4,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000100",
+   "name": "TCL科技",
+   "sector": "科技",
+   "close": 4.57,
+   "chg": -1.08,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -0.1,
+   "amt20": "14.24亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 4.792,
+   "ma10": 4.719,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.036 vs DEA +0.002）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 4.57 vs MA20 4.792（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 15 D 22 J -0"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 4.56 vs 前40日低点 4.27"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.036 DEA +0.002，柱 -0.077（前3柱 -0.073/-0.071/-0.073）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 10 → 今 -0（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.020 vs 实体 0.040，量比 0.3"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 4.57 vs MA10 4.719"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 5.02 低 4.56，现回撤 98%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 4.676｜触发✓CCI -123｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 15.22,
+    "pb": 1.48,
+    "mcap": 1002.95,
+    "roe": 9.7,
+    "fscore": 27,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "601231",
+   "name": "环旭电子",
+   "sector": "科技",
+   "close": 15.91,
+   "chg": -3.34,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -11.2,
+   "amt20": "3.87亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 17.28,
+   "ma10": 17.031,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.457 vs DEA -0.425）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 15.91 vs MA20 17.280（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 20 D 36 J -11"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 15.89 vs 前40日低点 15.5"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.457 DEA -0.425，柱 -0.064（前3柱 +0.052/+0.133/+0.276）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 2 → 今 -11（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.100 vs 实体 0.520，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 15.91 vs MA10 17.031"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 18.56 低 15.89，现回撤 99%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 18.851｜触发✓CCI -208｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 17.87,
+    "pb": 1.65,
+    "mcap": 380.08,
+    "roe": 9.2,
+    "fscore": 27,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600105",
+   "name": "永鼎股份",
+   "sector": "科技",
+   "close": 19.04,
+   "chg": -4.47,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -12.7,
+   "amt20": "19.32亿",
+   "gates": "✓✓✗",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 22.006,
+   "ma10": 21.397,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.811 vs DEA -0.644）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 19.04 vs MA20 22.006（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 11 D 23 J -13"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 19.02 vs 前40日低点 18.56"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.811 DEA -0.644，柱 -0.332（前3柱 -0.130/+0.039/+0.324）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 -8 → 今 -13（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.070 vs 实体 0.890，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 19.04 vs MA10 21.397"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 24.95 低 19.02，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 24.323｜触发✓CCI -197｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 42.99,
+    "pb": 7.28,
+    "mcap": 278.36,
+    "roe": 16.9,
+    "fscore": 25,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000062",
+   "name": "深圳华强",
+   "sector": "科技",
+   "close": 19.95,
+   "chg": -3.11,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -5.5,
+   "amt20": "19.08亿",
+   "gates": "✓✓✗",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 23.381,
+   "ma10": 21.766,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.167 vs DEA +0.401）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 19.95 vs MA20 23.381（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 5 D 10 J -5"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 19.8 vs 前40日低点 16.15"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.167 DEA +0.401，柱 -1.137（前3柱 -1.069/-1.019/-0.911）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 -5 → 今 -5（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.200 vs 实体 0.510，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 19.95 vs MA10 21.766"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 29.34 低 19.8，现回撤 98%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 21.012｜触发✗CCI -111｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 30.25,
+    "pb": 3.09,
+    "mcap": 208.66,
+    "roe": 10.2,
+    "fscore": 25,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002815",
+   "name": "崇达技术",
+   "sector": "科技",
+   "close": 14.53,
+   "chg": -4.22,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -2.0,
+   "amt20": "15.12亿",
+   "gates": "✓✓✗",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 16.438,
+   "ma10": 15.703,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.329 vs DEA -0.163）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 14.53 vs MA20 16.438（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 16 D 25 J -2"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 14.53 vs 前40日低点 13.0"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.329 DEA -0.163，柱 -0.333（前3柱 -0.241/-0.201/-0.079）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 13 → 今 -2（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.070 vs 实体 0.530，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 14.53 vs MA10 15.703"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 20.0 低 14.53，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 17.231｜触发✓CCI -182｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 27.22,
+    "pb": 1.93,
+    "mcap": 179.79,
+    "roe": 7.1,
+    "fscore": 25,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000725",
+   "name": "京东方Ａ",
+   "sector": "科技",
+   "close": 4.15,
+   "chg": -2.12,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -2.9,
+   "amt20": "25.81亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 4.379,
+   "ma10": 4.305,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.091 vs DEA -0.083）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 4.15 vs MA20 4.379（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "12-21金叉（前日K 34<35），当前 K 13 D 22 J -3"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 4.15 vs 前40日低点 4.12"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.091 DEA -0.083，柱 -0.017（前3柱 -0.005/-0.001/+0.010）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 9 → 今 -3（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.020 vs 实体 0.080，量比 0.6"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 4.15 vs MA10 4.305"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 4.79 低 4.15，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 4.652｜触发✓CCI -198｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 27.68,
+    "pb": 1.17,
+    "mcap": 1524.07,
+    "roe": 4.2,
+    "fscore": 24,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002185",
+   "name": "华天科技",
+   "sector": "科技",
+   "close": 12.69,
+   "chg": -2.16,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -5.0,
+   "amt20": "17.30亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 13.863,
+   "ma10": 13.38,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.381 vs DEA -0.291）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 12.69 vs MA20 13.863（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 5 D 10 J -5"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 12.69 vs 前40日低点 12.5"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.381 DEA -0.291，柱 -0.181（前3柱 -0.145/-0.126/-0.073）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 -2 → 今 -5（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.110 vs 实体 0.210，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 12.69 vs MA10 13.380"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 15.25 低 12.69，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 14.464｜触发✓CCI -169｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 36.18,
+    "pb": 2.08,
+    "mcap": 458.89,
+    "roe": 5.7,
+    "fscore": 24,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000823",
+   "name": "超声电子",
+   "sector": "科技",
+   "close": 17.67,
+   "chg": -4.8,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -9.8,
+   "amt20": "22.06亿",
+   "gates": "✓✓✗",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 20.33,
+   "ma10": 19.559,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.334 vs DEA -0.015）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 17.67 vs MA20 20.330（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 13 D 25 J -10"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 17.66 vs 前40日低点 15.32"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.334 DEA -0.015，柱 -0.638（前3柱 -0.505/-0.435/-0.281）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 -2 → 今 -10（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.100 vs 实体 0.690，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 17.67 vs MA10 19.559"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 24.46 低 17.66，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 20.170｜触发✓CCI -174｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 26.53,
+    "pb": 1.8,
+    "mcap": 105.13,
+    "roe": 6.8,
+    "fscore": 23,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600360",
+   "name": "华微电子",
+   "sector": "科技",
+   "close": 8.77,
+   "chg": -3.2,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -17.3,
+   "amt20": "6.17亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 9.516,
+   "ma10": 9.585,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.049 vs DEA +0.153）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 8.77 vs MA20 9.516（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 16 D 32 J -17"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 8.63 vs 前40日低点 7.73"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.049 DEA +0.153，柱 -0.209（前3柱 -0.128/-0.051/+0.020）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 -16 → 今 -17（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.160 vs 实体 0.240，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 8.77 vs MA10 9.585"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 10.43 低 8.63，现回撤 92%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 9.193｜触发✗CCI -191｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 45.8,
+    "pb": 2.37,
+    "mcap": 84.22,
+    "roe": 5.2,
+    "fscore": 20,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600353",
+   "name": "旭光电子",
+   "sector": "科技",
+   "close": 15.82,
+   "chg": -3.65,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -10.8,
+   "amt20": "7.48亿",
+   "gates": "✓✓✗",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 17.619,
+   "ma10": 17.276,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.575 vs DEA -0.545）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 15.82 vs MA20 17.619（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 16 D 30 J -11"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 15.81 vs 前40日低点 14.58"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.575 DEA -0.545，柱 -0.059（前3柱 +0.091/+0.216/+0.387）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 -0 → 今 -11（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.370 vs 实体 0.560，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 15.82 vs MA10 17.276"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 19.96 低 15.81，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 19.796｜触发✗CCI -217｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 77.37,
+    "pb": 6.72,
+    "mcap": 131.12,
+    "roe": 8.7,
+    "fscore": 17,
+    "fgrade": "B",
+    "flags": ""
+   }
+  },
+  {
+   "code": "000807",
+   "name": "云铝股份",
+   "sector": "有色",
+   "close": 19.28,
+   "chg": -1.43,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 0,
+   "entry": "0/5",
+   "j": 5.6,
+   "amt20": "6.86亿",
+   "gates": "✓✓✓",
+   "detail": "暂无",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 20.344,
+   "ma10": 20.017,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.670 vs DEA -0.715）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 19.28 vs MA20 20.344（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 29 D 41 J 6"
+    },
+    {
+     "key": "higher_low",
+     "on": false,
+     "detail": "近20日低点 19.27 vs 前40日低点 20.01"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.670 DEA -0.715，柱 +0.090（前3柱 +0.164/+0.231/+0.244）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 36 → 今 6（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.240 vs 实体 0.070，量比 0.6"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 19.28 vs MA10 20.017"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 21.3 低 19.27，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 22.692｜触发✓CCI -197｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 5.04,
+    "pb": 1.71,
+    "mcap": 668.62,
+    "roe": 33.9,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "002379",
+   "name": "宏桥控股",
+   "sector": "有色",
+   "close": 12.08,
+   "chg": -1.71,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 0,
+   "entry": "0/5",
+   "j": 10.7,
+   "amt20": "3.30亿",
+   "gates": "✓✓✓",
+   "detail": "暂无",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 12.755,
+   "ma10": 12.536,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.322 vs DEA -0.329）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 12.08 vs MA20 12.755（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "12-21金叉（前日K 23<35），当前 K 20 D 25 J 11"
+    },
+    {
+     "key": "higher_low",
+     "on": false,
+     "detail": "近20日低点 11.99 vs 前40日低点 12.03"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.322 DEA -0.329，柱 +0.014（前3柱 +0.062/+0.100/+0.095）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 23 → 今 11（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.120 vs 实体 0.140，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 12.08 vs MA10 12.536"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 13.67 低 11.99，现回撤 95%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 13.783｜触发✓CCI -184｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 5.74,
+    "pb": 2.41,
+    "mcap": 1574.16,
+    "roe": 42.0,
+    "fscore": 30,
+    "fgrade": "A",
+    "flags": ""
+   }
+  },
+  {
+   "code": "600595",
+   "name": "中孚实业",
+   "sector": "有色",
+   "close": 4.44,
+   "chg": -1.55,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 0,
+   "entry": "0/5",
+   "j": -7.5,
+   "amt20": "2.17亿",
+   "gates": "✓✓✓",
+   "detail": "暂无",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 4.613,
+   "ma10": 4.608,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.125 vs DEA -0.143）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 4.44 vs MA20 4.613（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 28 D 46 J -8"
+    },
+    {
+     "key": "higher_low",
+     "on": false,
+     "detail": "近20日低点 4.44 vs 前40日低点 4.44"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.125 DEA -0.143，柱 +0.036（前3柱 +0.055/+0.071/+0.079）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 17 → 今 -8（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.060 vs 实体 0.040，量比 0.6"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 4.44 vs MA10 4.608"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 4.74 低 4.44，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 5.170｜触发✗CCI -218｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ],
+   "fund": {
+    "pe": 5.27,
+    "pb": 0.92,
+    "mcap": 177.95,
+    "roe": 17.5,
+    "fscore": 28,
+    "fgrade": "A",
+    "flags": ""
+   }
+  }
+ ],
+ "etfs": [
+  {
+   "code": "510880",
+   "name": "红利ETF华泰柏瑞",
+   "sector": "ETF",
+   "close": 3.47,
+   "chg": 0.35,
+   "stage": "B+",
+   "stageName": "B+_鱼头启动",
+   "score": 65,
+   "entry": "3/5",
+   "j": 74.3,
+   "amt20": "0.04亿",
+   "gates": "✗✗✓",
+   "detail": "站上中轨、higher_low、放量阳线；60分钟12-23 10:30金叉 DIF +0.004（贴零轴），现价 3.469 > 60分钟MA20 3.451｜E5放量阳线✅ 12-23 10:30 量比2.2｜红柱扩张✅",
+   "action": "🚀 鱼头启动：60分钟趋势已起，可贴60分钟MA20试探首仓（半仓内）",
+   "m60": "60分钟12-23 10:30金叉 DIF +0.004（贴零轴），现价 3.469 > 60分钟MA20 3.451｜E5放量阳线✅ 12-23 10:30 量比2.2｜红柱扩张✅",
+   "ma20": 3.427,
+   "ma10": 3.452,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.017 vs DEA +0.013）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 3.47 vs MA20 3.427（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 73 D 72 J 74（K>D 但金叉超5日或非低位）"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 3.353 vs 前40日低点 3.281"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 30.2）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.017 DEA +0.013，柱 +0.008（前3柱 +0.008/+0.009/+0.006）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 72 → 今 74（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.010 vs 实体 0.020，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 3.47 vs MA10 3.452"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 3.49 低 3.353，现回撤 15%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✓MA60 3.409｜触发✗CCI 118｜R1✗ R2✗ R3✓ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  },
+  {
+   "code": "518880",
+   "name": "华安黄金ETF",
+   "sector": "ETF",
+   "close": 7.41,
+   "chg": -0.82,
+   "stage": "A",
+   "stageName": "A_底部观察区",
+   "score": 40,
+   "entry": "2/5",
+   "j": 16.4,
+   "amt20": "0.36亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "观察池：不动作，等信号凑齐",
+   "m60": "",
+   "ma20": 7.512,
+   "ma10": 7.489,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.096 vs DEA -0.107）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 7.41 vs MA20 7.512（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 24 D 28 J 16"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 7.281 vs 前40日低点 7.169"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 76.0）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.096 DEA -0.107，柱 +0.022（前3柱 +0.026/+0.022/+0.037）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 19 → 今 16（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.000 vs 实体 0.030，量比 0.2"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 7.41 vs MA10 7.489"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 7.754 低 7.281，现回撤 73%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 7.927｜触发✓CCI -92｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  },
+  {
+   "code": "512690",
+   "name": "酒ETF鹏华",
+   "sector": "ETF",
+   "close": 0.47,
+   "chg": 0.21,
+   "stage": "C",
+   "stageName": "C_趋势中",
+   "score": 45,
+   "entry": "2/5",
+   "j": 21.1,
+   "amt20": "0.07亿",
+   "gates": "✗✓✓",
+   "detail": "站上中轨、higher_low",
+   "action": "持有者拿住，未上车不追",
+   "m60": "",
+   "ma20": 0.467,
+   "ma10": 0.472,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.008 vs DEA +0.009）"
+    },
+    {
+     "key": "站上中轨",
+     "on": true,
+     "detail": "收盘 0.47 vs MA20 0.467（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 32 D 38 J 21"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 0.428 vs 前40日低点 0.403"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.008 DEA +0.009，柱 -0.003（前3柱 -0.002/-0.002/-0.002）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 18 → 今 21（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.000 vs 实体 0.000，量比 0.3"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 0.47 vs MA10 0.472"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": false,
+     "detail": "20日高 0.491 低 0.428，现回撤 33%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✓MA60 0.441｜触发✗CCI -50｜R1✗ R2✗ R3✓ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": true
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  },
+  {
+   "code": "512880",
+   "name": "证券ETF国泰",
+   "sector": "ETF",
+   "close": 0.961,
+   "chg": 0.84,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 90,
+   "entry": "4/5",
+   "j": 42.9,
+   "amt20": "0.09亿",
+   "gates": "✗✓✓",
+   "detail": "MACD金叉、KDJ低位金叉、higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 0.967,
+   "ma10": 0.96,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": true,
+     "detail": "12-21金叉 DIF -0.009（零轴下方·底部，均认可），当前 DIF -0.008 > DEA -0.009"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 0.961 vs MA20 0.967（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": true,
+     "detail": "12-25金叉（前日K 18<35），当前 K 31 D 25 J 43"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 0.949 vs 前40日低点 0.94"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-25放量阳线（量比 67.5）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.008 DEA -0.009，柱 +0.001（前3柱 +0.000/+0.000/+0.001）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 10 → 今 43（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.009 vs 实体 0.008，量比 1.1"
+    },
+    {
+     "key": "破MA10",
+     "on": false,
+     "detail": "收盘 0.961 vs MA10 0.960"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 1.008 低 0.949，现回撤 80%"
+    }
+   ],
+   "six": "2/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 0.991｜触发✓CCI -23｜R1✓ R2✗ R3✗ R4✓ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": true
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": true
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  },
+  {
+   "code": "159819",
+   "name": "人工智能ETF易方达",
+   "sector": "ETF",
+   "close": 1.279,
+   "chg": -2.22,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 45,
+   "entry": "2/5",
+   "j": -10.2,
+   "amt20": "0.04亿",
+   "gates": "✗✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 1.375,
+   "ma10": 1.351,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.019 vs DEA -0.011）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 1.279 vs MA20 1.375（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 15 D 28 J -10"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 1.277 vs 前40日低点 1.216"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 80.0）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.019 DEA -0.011，柱 -0.016（前3柱 -0.010/-0.005/+0.005）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 -2 → 今 -10（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.016 vs 实体 0.019，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 1.279 vs MA10 1.351"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 1.462 低 1.277，现回撤 99%"
+    }
+   ],
+   "six": "1/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 1.407｜触发✓CCI -164｜R1✗ R2✗ R3✗ R4✗ R5✓（量比1.3）",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": true
+    }
+   ]
+  },
+  {
+   "code": "159915",
+   "name": "创业板ETF易方达",
+   "sector": "ETF",
+   "close": 2.22,
+   "chg": -1.55,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 40,
+   "entry": "2/5",
+   "j": -10.1,
+   "amt20": "1.08亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 2.364,
+   "ma10": 2.32,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.055 vs DEA -0.050）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 2.22 vs MA20 2.364（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 15 D 28 J -10"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 2.22 vs 前40日低点 2.17"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 61.2）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.055 DEA -0.050，柱 -0.009（前3柱 -0.001/+0.005/+0.019）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 0 → 今 -10（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.020 vs 实体 0.030，量比 0.4"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 2.22 vs MA10 2.320"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 2.576 低 2.22，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 2.528｜触发✓CCI -178｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  },
+  {
+   "code": "588000",
+   "name": "科创50ETF华夏",
+   "sector": "ETF",
+   "close": 1.3,
+   "chg": -2.69,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 40,
+   "entry": "2/5",
+   "j": -2.4,
+   "amt20": "0.96亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 1.417,
+   "ma10": 1.38,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.014 vs DEA +0.000）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 1.3 vs MA20 1.417（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 9 D 14 J -2"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 1.3 vs 前40日低点 1.197"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 70.9）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.014 DEA +0.000，柱 -0.030（前3柱 -0.025/-0.022/-0.013）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 5 → 今 -2（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.010 vs 实体 0.030，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 1.3 vs MA10 1.380"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 1.565 低 1.3，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 1.394｜触发✓CCI -156｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  },
+  {
+   "code": "588710",
+   "name": "UC科创半导体设备ETF",
+   "sector": "ETF",
+   "close": 0.73,
+   "chg": -4.45,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 40,
+   "entry": "2/5",
+   "j": -5.2,
+   "amt20": "0.30亿",
+   "gates": "✓✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 0.816,
+   "ma10": 0.801,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.001 vs DEA +0.011）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 0.73 vs MA20 0.816（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 9 D 16 J -5"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 0.73 vs 前40日低点 0.592"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 61.3）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.001 DEA +0.011，柱 -0.025（前3柱 -0.019/-0.016/-0.007）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 1 → 今 -5（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.010 vs 实体 0.030，量比 0.6"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 0.73 vs MA10 0.801"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 0.968 低 0.73，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 0.780｜触发✓CCI -166｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  },
+  {
+   "code": "512480",
+   "name": "半导体ETF国联安",
+   "sector": "ETF",
+   "close": 0.73,
+   "chg": -2.93,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 40,
+   "entry": "2/5",
+   "j": -5.5,
+   "amt20": "0.11亿",
+   "gates": "✗✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 0.805,
+   "ma10": 0.782,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.012 vs DEA -0.004）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 0.73 vs MA20 0.805（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 8 D 15 J -5"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 0.73 vs 前40日低点 0.688"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 63.6）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.012 DEA -0.004，柱 -0.017（前3柱 -0.013/-0.011/-0.005）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 -0 → 今 -5（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.010 vs 实体 0.020，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 0.73 vs MA10 0.782"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 0.894 低 0.73，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 0.806｜触发✓CCI -164｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  },
+  {
+   "code": "512760",
+   "name": "芯片ETF华夏",
+   "sector": "ETF",
+   "close": 0.78,
+   "chg": -3.35,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 40,
+   "entry": "2/5",
+   "j": -4.6,
+   "amt20": "0.03亿",
+   "gates": "✗✓✓",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 0.865,
+   "ma10": 0.839,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.014 vs DEA -0.004）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 0.78 vs MA20 0.865（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 8 D 14 J -5"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 0.78 vs 前40日低点 0.745"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 62.6）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.014 DEA -0.004，柱 -0.019（前3柱 -0.015/-0.012/-0.006）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 1 → 今 -5（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.010 vs 实体 0.020，量比 0.6"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 0.78 vs MA10 0.839"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 0.96 低 0.78，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 0.864｜触发✓CCI -171｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  },
+  {
+   "code": "512010",
+   "name": "医药ETF易方达",
+   "sector": "ETF",
+   "close": 0.38,
+   "chg": -1.04,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 40,
+   "entry": "2/5",
+   "j": 12.3,
+   "amt20": "0.03亿",
+   "gates": "✗✗✓",
+   "detail": "higher_low、放量阳线",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 0.385,
+   "ma10": 0.384,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF +0.000 vs DEA +0.001）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 0.38 vs MA20 0.385（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 29 D 37 J 12"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 0.377 vs 前40日低点 0.361"
+    },
+    {
+     "key": "放量阳线",
+     "on": true,
+     "detail": "12-24放量阳线（量比 58.1）"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF +0.000 DEA +0.001，柱 -0.001（前3柱 -0.001/-0.001/-0.001）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 34 → 今 12（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.010 vs 实体 0.000，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 0.38 vs MA10 0.384"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 0.395 低 0.377，现回撤 83%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✓MA60 0.381｜触发✗CCI -83｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  },
+  {
+   "code": "510300",
+   "name": "沪深300ETF华泰柏瑞",
+   "sector": "ETF",
+   "close": 3.99,
+   "chg": -0.4,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -6.6,
+   "amt20": "0.70亿",
+   "gates": "✓✗✓",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 4.077,
+   "ma10": 4.045,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.029 vs DEA -0.024）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 3.99 vs MA20 4.077（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 13 D 22 J -7"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 3.99 vs 前40日低点 3.952"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.029 DEA -0.024，柱 -0.011（前3柱 -0.007/-0.004/+0.002）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 3 → 今 -7（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.030 vs 实体 0.010，量比 0.2"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 3.99 vs MA10 4.045"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 4.195 低 3.99，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 4.138｜触发✓CCI -152｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  },
+  {
+   "code": "515050",
+   "name": "5G通信ETF",
+   "sector": "ETF",
+   "close": 0.57,
+   "chg": -3.39,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -9.8,
+   "amt20": "0.07亿",
+   "gates": "✗✓✓",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 0.641,
+   "ma10": 0.622,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.022 vs DEA -0.018）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 0.57 vs MA20 0.641（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 15 D 28 J -10"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 0.57 vs 前40日低点 0.562"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.022 DEA -0.018，柱 -0.007（前3柱 -0.003/+0.001/+0.008）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 1 → 今 -10（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.000 vs 实体 0.020，量比 0.3"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 0.57 vs MA10 0.622"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 0.72 低 0.57，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 0.703｜触发✓CCI -176｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  },
+  {
+   "code": "159381",
+   "name": "创业板人工智能ETF华夏",
+   "sector": "ETF",
+   "close": 0.72,
+   "chg": -2.7,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": -10.5,
+   "amt20": "0.05亿",
+   "gates": "✗✓✓",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 0.796,
+   "ma10": 0.776,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.021 vs DEA -0.016）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 0.72 vs MA20 0.796（中轨上行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 16 D 30 J -11"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 0.72 vs 前40日低点 0.676"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.021 DEA -0.016，柱 -0.009（前3柱 -0.004/-0.000/+0.008）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 0 → 今 -11（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.000 vs 实体 0.020，量比 0.5"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 0.72 vs MA10 0.776"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 0.887 低 0.72，现回撤 100%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 0.854｜触发✓CCI -176｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  },
+  {
+   "code": "516160",
+   "name": "新能源车ETF",
+   "sector": "ETF",
+   "close": 1.8,
+   "chg": 0.0,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 20,
+   "entry": "1/5",
+   "j": 0.1,
+   "amt20": "0.01亿",
+   "gates": "✗✓✓",
+   "detail": "higher_low",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 1.841,
+   "ma10": 1.828,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.032 vs DEA -0.035）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 1.8 vs MA20 1.841（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 23 D 34 J 0"
+    },
+    {
+     "key": "higher_low",
+     "on": true,
+     "detail": "近20日低点 1.79 vs 前40日低点 1.738"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": true,
+     "detail": "DIF -0.032 DEA -0.035，柱 +0.007（前3柱 +0.008/+0.011/+0.016）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 5 → 今 0（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.010 vs 实体 0.000，量比 0.6"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 1.8 vs MA10 1.828"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 1.924 低 1.79，现回撤 93%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✗MA60 1.956｜触发✗CCI -132｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": false
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": false
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  },
+  {
+   "code": "159611",
+   "name": "电力ETF广发",
+   "sector": "ETF",
+   "close": 1.001,
+   "chg": -0.1,
+   "stage": "E",
+   "stageName": "E_下跌中继",
+   "score": 0,
+   "entry": "0/5",
+   "j": 0.7,
+   "amt20": "0.03亿",
+   "gates": "✗✗✗",
+   "detail": "暂无",
+   "action": "冷却池：禁止抄底",
+   "m60": "",
+   "ma20": 1.02,
+   "ma10": 1.014,
+   "entryFlags": [
+    {
+     "key": "MACD金叉",
+     "on": false,
+     "detail": "近5日无金叉（DIF -0.007 vs DEA -0.005）"
+    },
+    {
+     "key": "站上中轨",
+     "on": false,
+     "detail": "收盘 1.001 vs MA20 1.020（中轨走平/下行）"
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false,
+     "detail": "近5日无低位金叉，当前 K 12 D 17 J 1"
+    },
+    {
+     "key": "higher_low",
+     "on": false,
+     "detail": "近20日低点 0.997 vs 前40日低点 1.011"
+    },
+    {
+     "key": "放量阳线",
+     "on": false,
+     "detail": "近2日无放量阳线"
+    }
+   ],
+   "exitFlags": [
+    {
+     "key": "MACD高位死叉或红柱连缩",
+     "on": false,
+     "detail": "DIF -0.007 DEA -0.005，柱 -0.005（前3柱 -0.005/-0.004/-0.004）"
+    },
+    {
+     "key": "J值超买拐头",
+     "on": false,
+     "detail": "J 前日 -1 → 今 1（未超买）"
+    },
+    {
+     "key": "放量长上影或吞没",
+     "on": false,
+     "detail": "上影 0.004 vs 实体 0.001，量比 0.3"
+    },
+    {
+     "key": "破MA10",
+     "on": true,
+     "detail": "收盘 1.001 vs MA10 1.014"
+    },
+    {
+     "key": "高点回撤过半",
+     "on": true,
+     "detail": "20日高 1.039 低 0.997，现回撤 90%"
+    }
+   ],
+   "six": "0/5",
+   "sixGrade": "不足",
+   "sixDetail": "前置✓MA60 1.030｜触发✓CCI -113｜R1✗ R2✗ R3✗ R4✗ R5✗",
+   "sixFlags": [
+    {
+     "key": "MA60不逆势",
+     "on": true
+    },
+    {
+     "key": "CCI触底拐头",
+     "on": true
+    },
+    {
+     "key": "KDJ低位金叉",
+     "on": false
+    },
+    {
+     "key": "SAR转红维持",
+     "on": false
+    },
+    {
+     "key": "站上中轨",
+     "on": false
+    },
+    {
+     "key": "MACD金叉",
+     "on": false
+    },
+    {
+     "key": "放量确认",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "recommendations": {
+  "date": "20261225",
+  "generated": "11:37",
+  "session": "midday",
+  "note": "午间快照（上午收盘后自动生成）：趋势中=C阶段；启动刚突破=B+鱼头或放量突破20日新高；精选=两组未展示候选中「趋势强·弹性好·贴近上车」综合评分最高的1只，目标共10只（候选不足宁缺毋滥）。收盘后15:05更新为20只完整版。仅供个人研究，不构成投资建议。",
+  "trend": [
+   {
+    "code": "002517",
+    "name": "恺英网络",
+    "sector": "科技",
+    "is_etf": false,
+    "close": 15.79,
+    "chg": -0.63,
+    "stage": "C",
+    "stageName": "C_趋势中",
+    "score": 55,
+    "entry": "2/5",
+    "six": "3/5",
+    "sixGrade": "接近",
+    "j": 76.6,
+    "amt20": "5.08亿",
+    "ma20": 14.999,
+    "ma10": 15.403,
+    "detail": "站上中轨、higher_low",
+    "reason": "五信号共振·趋势确认、🧭BOLL三轨同升×8日·底部反转",
+    "action": "持有者拿住，未上车不追",
+    "m60": "",
+    "bollRev": true,
+    "bollDays": 8,
+    "bollFrom": 21.9,
+    "bollBottom": "2026-11-26"
+   },
+   {
+    "code": "601958",
+    "name": "金钼股份",
+    "sector": "有色",
+    "is_etf": false,
+    "close": 17.23,
+    "chg": -1.26,
+    "stage": "C",
+    "stageName": "C_趋势中",
+    "score": 50,
+    "entry": "2/5",
+    "six": "2/5",
+    "sixGrade": "不足",
+    "j": 70.6,
+    "amt20": "5.44亿",
+    "ma20": 16.334,
+    "ma10": 16.614,
+    "detail": "站上中轨、higher_low",
+    "reason": "五信号共振·趋势确认、🧭BOLL三轨同升×7日·底部反转",
+    "action": "持有者拿住，未上车不追",
+    "m60": "",
+    "bollRev": true,
+    "bollDays": 7,
+    "bollFrom": 17.7,
+    "bollBottom": "2026-11-25"
+   },
+   {
+    "code": "512690",
+    "name": "酒ETF鹏华",
+    "sector": "ETF",
+    "is_etf": true,
+    "close": 0.47,
+    "chg": 0.21,
+    "stage": "C",
+    "stageName": "C_趋势中",
+    "score": 45,
+    "entry": "2/5",
+    "six": "1/5",
+    "sixGrade": "不足",
+    "j": 21.1,
+    "amt20": "0.07亿",
+    "ma20": 0.467,
+    "ma10": 0.472,
+    "detail": "站上中轨、higher_low",
+    "reason": "五信号共振·趋势确认",
+    "action": "持有者拿住，未上车不追",
+    "m60": ""
+   },
+   {
+    "code": "603000",
+    "name": "人民网",
+    "sector": "科技",
+    "is_etf": false,
+    "close": 15.89,
+    "chg": -0.38,
+    "stage": "C",
+    "stageName": "C_趋势中",
+    "score": 45,
+    "entry": "2/5",
+    "six": "1/5",
+    "sixGrade": "不足",
+    "j": 34.9,
+    "amt20": "2.54亿",
+    "ma20": 15.749,
+    "ma10": 15.838,
+    "detail": "站上中轨、higher_low",
+    "reason": "五信号共振·趋势确认",
+    "action": "持有者拿住，未上车不追",
+    "m60": ""
+   },
+   {
+    "code": "002555",
+    "name": "三七互娱",
+    "sector": "科技",
+    "is_etf": false,
+    "close": 14.64,
+    "chg": -1.55,
+    "stage": "C",
+    "stageName": "C_趋势中",
+    "score": 45,
+    "entry": "2/5",
+    "six": "1/5",
+    "sixGrade": "不足",
+    "j": 57.1,
+    "amt20": "4.69亿",
+    "ma20": 14.405,
+    "ma10": 14.64,
+    "detail": "站上中轨、higher_low",
+    "reason": "五信号共振·趋势确认",
+    "action": "持有者拿住，未上车不追",
+    "m60": ""
+   }
+  ],
+  "breakout": [
+   {
+    "code": "002236",
+    "name": "大华股份",
+    "sector": "科技",
+    "is_etf": false,
+    "close": 14.84,
+    "chg": 0.2,
+    "stage": "B+",
+    "stageName": "B+_鱼头启动",
+    "score": 90,
+    "entry": "4/5",
+    "six": "2/5",
+    "sixGrade": "不足",
+    "j": 63.5,
+    "amt20": "5.03亿",
+    "ma20": 14.783,
+    "ma10": 14.78,
+    "detail": "站上中轨、KDJ低位金叉、higher_low、放量阳线",
+    "reason": "60分钟鱼头刚启动",
+    "action": "🚀 鱼头启动：60分钟趋势已起，可贴60分钟MA20试探首仓（半仓内）",
+    "m60": "60分钟12-25 11:30金叉 DIF +0.009（贴零轴），现价 14."
+   },
+   {
+    "code": "510880",
+    "name": "红利ETF华泰柏瑞",
+    "sector": "ETF",
+    "is_etf": true,
+    "close": 3.47,
+    "chg": 0.35,
+    "stage": "B+",
+    "stageName": "B+_鱼头启动",
+    "score": 65,
+    "entry": "3/5",
+    "six": "1/5",
+    "sixGrade": "不足",
+    "j": 74.3,
+    "amt20": "0.04亿",
+    "ma20": 3.427,
+    "ma10": 3.452,
+    "detail": "站上中轨、higher_low、放量阳线",
+    "reason": "60分钟鱼头刚启动",
+    "action": "🚀 鱼头启动：60分钟趋势已起，可贴60分钟MA20试探首仓（半仓内）",
+    "m60": "60分钟12-23 10:30金叉 DIF +0.004（贴零轴），现价 3.4"
+   }
+  ],
+  "picks": [],
+  "etf": [
+   {
+    "code": "510880",
+    "name": "红利ETF华泰柏瑞",
+    "sector": "ETF",
+    "is_etf": true,
+    "close": 3.47,
+    "chg": 0.35,
+    "stage": "B+",
+    "stageName": "B+_鱼头启动",
+    "score": 65,
+    "entry": "3/5",
+    "six": "1/5",
+    "sixGrade": "不足",
+    "j": 74.3,
+    "amt20": "0.04亿",
+    "ma20": 3.427,
+    "ma10": 3.452,
+    "detail": "站上中轨、higher_low、放量阳线",
+    "reason": "🎯综合10.44=趋势1/5+弹性1.1%+B+贴近上车·乖离+1.3%｜60分钟鱼头刚启动",
+    "action": "🚀 鱼头启动：60分钟趋势已起，可贴60分钟MA20试探首仓（半仓内）",
+    "m60": "60分钟12-23 10:30金叉 DIF +0.004（贴零轴），现价 3.4"
+   },
+   {
+    "code": "512690",
+    "name": "酒ETF鹏华",
+    "sector": "ETF",
+    "is_etf": true,
+    "close": 0.47,
+    "chg": 0.21,
+    "stage": "C",
+    "stageName": "C_趋势中",
+    "score": 45,
+    "entry": "2/5",
+    "six": "1/5",
+    "sixGrade": "不足",
+    "j": 21.1,
+    "amt20": "0.07亿",
+    "ma20": 0.467,
+    "ma10": 0.472,
+    "detail": "站上中轨、higher_low",
+    "reason": "🎯综合9.01=趋势1/5·C共振+弹性2.4%+C贴近上车·乖离+0.7%｜五信号共振·趋势确认",
+    "action": "持有者拿住，未上车不追",
+    "m60": ""
+   },
+   {
+    "code": "518880",
+    "name": "华安黄金ETF",
+    "sector": "ETF",
+    "is_etf": true,
+    "close": 7.41,
+    "chg": -0.82,
+    "stage": "A",
+    "stageName": "A_底部观察区",
+    "score": 40,
+    "entry": "2/5",
+    "six": "0/5",
+    "sixGrade": "不足",
+    "j": 16.4,
+    "amt20": "0.36亿",
+    "ma20": 7.512,
+    "ma10": 7.489,
+    "detail": "higher_low、放量阳线",
+    "reason": "🎯综合1.91=趋势0/5+弹性1.1%+A贴近上车·乖离-1.4%｜A底部·观察区",
+    "action": "观察池：不动作，等信号凑齐",
+    "m60": ""
+   },
+   {
+    "code": "512880",
+    "name": "证券ETF国泰",
+    "sector": "ETF",
+    "is_etf": true,
+    "close": 0.961,
+    "chg": 0.84,
+    "stage": "E",
+    "stageName": "E_下跌中继",
+    "score": 90,
+    "entry": "4/5",
+    "six": "2/5",
+    "sixGrade": "不足",
+    "j": 42.9,
+    "amt20": "0.09亿",
+    "ma20": 0.967,
+    "ma10": 0.96,
+    "detail": "MACD金叉、KDJ低位金叉、higher_low、放量阳线",
+    "reason": "❄️冷却期·等企稳信号｜暂无",
+    "action": "冷却池：禁止抄底",
+    "m60": ""
+   },
+   {
+    "code": "159819",
+    "name": "人工智能ETF易方达",
+    "sector": "ETF",
+    "is_etf": true,
+    "close": 1.279,
+    "chg": -2.22,
+    "stage": "E",
+    "stageName": "E_下跌中继",
+    "score": 45,
+    "entry": "2/5",
+    "six": "1/5",
+    "sixGrade": "不足",
+    "j": -10.2,
+    "amt20": "0.04亿",
+    "ma20": 1.375,
+    "ma10": 1.351,
+    "detail": "higher_low、放量阳线",
+    "reason": "❄️冷却期·等企稳信号｜暂无",
+    "action": "冷却池：禁止抄底",
+    "m60": ""
+   },
+   {
+    "code": "588710",
+    "name": "UC科创半导体设备ETF",
+    "sector": "ETF",
+    "is_etf": true,
+    "close": 0.73,
+    "chg": -4.45,
+    "stage": "E",
+    "stageName": "E_下跌中继",
+    "score": 40,
+    "entry": "2/5",
+    "six": "0/5",
+    "sixGrade": "不足",
+    "j": -5.2,
+    "amt20": "0.30亿",
+    "ma20": 0.816,
+    "ma10": 0.801,
+    "detail": "higher_low、放量阳线",
+    "reason": "❄️冷却期·等企稳信号｜暂无",
+    "action": "冷却池：禁止抄底",
+    "m60": ""
+   },
+   {
+    "code": "515050",
+    "name": "5G通信ETF",
+    "sector": "ETF",
+    "is_etf": true,
+    "close": 0.57,
+    "chg": -3.39,
+    "stage": "E",
+    "stageName": "E_下跌中继",
+    "score": 20,
+    "entry": "1/5",
+    "six": "0/5",
+    "sixGrade": "不足",
+    "j": -9.8,
+    "amt20": "0.07亿",
+    "ma20": 0.641,
+    "ma10": 0.622,
+    "detail": "higher_low",
+    "reason": "❄️冷却期·等企稳信号｜暂无",
+    "action": "冷却池：禁止抄底",
+    "m60": ""
+   },
+   {
+    "code": "512480",
+    "name": "半导体ETF国联安",
+    "sector": "ETF",
+    "is_etf": true,
+    "close": 0.73,
+    "chg": -2.93,
+    "stage": "E",
+    "stageName": "E_下跌中继",
+    "score": 40,
+    "entry": "2/5",
+    "six": "0/5",
+    "sixGrade": "不足",
+    "j": -5.5,
+    "amt20": "0.11亿",
+    "ma20": 0.805,
+    "ma10": 0.782,
+    "detail": "higher_low、放量阳线",
+    "reason": "❄️冷却期·等企稳信号｜暂无",
+    "action": "冷却池：禁止抄底",
+    "m60": ""
+   },
+   {
+    "code": "159381",
+    "name": "创业板人工智能ETF华夏",
+    "sector": "ETF",
+    "is_etf": true,
+    "close": 0.72,
+    "chg": -2.7,
+    "stage": "E",
+    "stageName": "E_下跌中继",
+    "score": 20,
+    "entry": "1/5",
+    "six": "0/5",
+    "sixGrade": "不足",
+    "j": -10.5,
+    "amt20": "0.05亿",
+    "ma20": 0.796,
+    "ma10": 0.776,
+    "detail": "higher_low",
+    "reason": "❄️冷却期·等企稳信号｜暂无",
+    "action": "冷却池：禁止抄底",
+    "m60": ""
+   },
+   {
+    "code": "512760",
+    "name": "芯片ETF华夏",
+    "sector": "ETF",
+    "is_etf": true,
+    "close": 0.78,
+    "chg": -3.35,
+    "stage": "E",
+    "stageName": "E_下跌中继",
+    "score": 40,
+    "entry": "2/5",
+    "six": "0/5",
+    "sixGrade": "不足",
+    "j": -4.6,
+    "amt20": "0.03亿",
+    "ma20": 0.865,
+    "ma10": 0.839,
+    "detail": "higher_low、放量阳线",
+    "reason": "❄️冷却期·等企稳信号｜暂无",
+    "action": "冷却池：禁止抄底",
+    "m60": ""
+   }
+  ],
+  "reversal": [
+   {
+    "code": "002517",
+    "name": "恺英网络",
+    "sector": "科技",
+    "is_etf": false,
+    "close": 15.79,
+    "chg": -0.63,
+    "stage": "C",
+    "stageName": "C_趋势中",
+    "score": 55,
+    "entry": "2/5",
+    "six": "3/5",
+    "sixGrade": "接近",
+    "j": 76.6,
+    "amt20": "5.08亿",
+    "ma20": 14.999,
+    "ma10": 15.403,
+    "detail": "站上中轨、higher_low",
+    "reason": "五信号共振·趋势确认、🧭BOLL三轨同升×8日·底部反转",
+    "action": "持有者拿住，未上车不追",
+    "m60": "",
+    "bollRev": true,
+    "bollDays": 8,
+    "bollFrom": 21.9,
+    "bollBottom": "2026-11-26",
+    "rtier": "S"
+   },
+   {
+    "code": "601958",
+    "name": "金钼股份",
+    "sector": "有色",
+    "is_etf": false,
+    "close": 17.23,
+    "chg": -1.26,
+    "stage": "C",
+    "stageName": "C_趋势中",
+    "score": 50,
+    "entry": "2/5",
+    "six": "2/5",
+    "sixGrade": "不足",
+    "j": 70.6,
+    "amt20": "5.44亿",
+    "ma20": 16.334,
+    "ma10": 16.614,
+    "detail": "站上中轨、higher_low",
+    "reason": "五信号共振·趋势确认、🧭BOLL三轨同升×7日·底部反转",
+    "action": "持有者拿住，未上车不追",
+    "m60": "",
+    "bollRev": true,
+    "bollDays": 7,
+    "bollFrom": 17.7,
+    "bollBottom": "2026-11-25",
+    "rtier": "S"
+   },
+   {
+    "code": "000997",
+    "name": "新 大 陆",
+    "sector": "科技",
+    "is_etf": false,
+    "close": 19.02,
+    "chg": -0.68,
+    "stage": "B",
+    "stageName": "B_上车临近",
+    "score": 75,
+    "entry": "3/5",
+    "six": "3/5",
+    "sixGrade": "接近",
+    "j": 62.3,
+    "amt20": "4.07亿",
+    "ma20": 18.109,
+    "ma10": 18.726,
+    "detail": "站上中轨、higher_low、放量阳线",
+    "reason": "⭐B阶段·上车临近、🧭BOLL三轨同升×16日·底部反转",
+    "action": "⭐ 观察池置顶：每日核对",
+    "m60": "",
+    "bollRev": true,
+    "bollDays": 16,
+    "bollFrom": 28.0,
+    "bollBottom": "2026-11-26",
+    "rtier": "S"
+   },
+   {
+    "code": "002600",
+    "name": "领益智造",
+    "sector": "科技",
+    "is_etf": false,
+    "close": 11.18,
+    "chg": -3.95,
+    "stage": "B",
+    "stageName": "B_上车临近",
+    "score": 70,
+    "entry": "3/5",
+    "six": "2/5",
+    "sixGrade": "不足",
+    "j": 43.2,
+    "amt20": "9.52亿",
+    "ma20": 11.062,
+    "ma10": 11.297,
+    "detail": "站上中轨、higher_low、放量阳线",
+    "reason": "⭐B阶段·上车临近、🧭BOLL三轨同升×9日·底部反转",
+    "action": "⭐ 观察池置顶：每日核对",
+    "m60": "",
+    "bollRev": true,
+    "bollDays": 9,
+    "bollFrom": 14.2,
+    "bollBottom": "2026-11-26",
+    "rtier": "S"
+   },
+   {
+    "code": "600366",
+    "name": "宁波韵升",
+    "sector": "有色",
+    "is_etf": false,
+    "close": 10.52,
+    "chg": 2.63,
+    "stage": "B",
+    "stageName": "B_上车临近",
+    "score": 70,
+    "entry": "3/5",
+    "six": "2/5",
+    "sixGrade": "不足",
+    "j": 87.3,
+    "amt20": "3.50亿",
+    "ma20": 9.628,
+    "ma10": 9.783,
+    "detail": "站上中轨、higher_low、放量阳线",
+    "reason": "⭐B阶段·上车临近、🧭BOLL三轨同升×9日·底部反转",
+    "action": "⭐ 观察池置顶：每日核对",
+    "m60": "",
+    "bollRev": true,
+    "bollDays": 9,
+    "bollFrom": 25.2,
+    "bollBottom": "2026-11-26",
+    "rtier": "S"
+   },
+   {
+    "code": "002987",
+    "name": "京北方",
+    "sector": "科技",
+    "is_etf": false,
+    "close": 12.47,
+    "chg": 0.73,
+    "stage": "B",
+    "stageName": "B_上车临近",
+    "score": 70,
+    "entry": "3/5",
+    "six": "2/5",
+    "sixGrade": "不足",
+    "j": 81.3,
+    "amt20": "3.68亿",
+    "ma20": 10.942,
+    "ma10": 11.441,
+    "detail": "站上中轨、higher_low、放量阳线",
+    "reason": "⭐B阶段·上车临近、🧭BOLL三轨同升×13日·底部反转",
+    "action": "⭐ 观察池置顶：每日核对",
+    "m60": "",
+    "bollRev": true,
+    "bollDays": 13,
+    "bollFrom": 42.4,
+    "bollBottom": "2026-11-26",
+    "rtier": "S"
+   },
+   {
+    "code": "600776",
+    "name": "东方通信",
+    "sector": "科技",
+    "is_etf": false,
+    "close": 12.61,
+    "chg": 1.86,
+    "stage": "B",
+    "stageName": "B_上车临近",
+    "score": 65,
+    "entry": "3/5",
+    "six": "1/5",
+    "sixGrade": "不足",
+    "j": 85.2,
+    "amt20": "4.46亿",
+    "ma20": 11.647,
+    "ma10": 12.01,
+    "detail": "站上中轨、higher_low、放量阳线",
+    "reason": "⭐B阶段·上车临近、🧭BOLL三轨同升×9日·底部反转",
+    "action": "⭐ 观察池置顶：每日核对",
+    "m60": "",
+    "bollRev": true,
+    "bollDays": 9,
+    "bollFrom": 26.4,
+    "bollBottom": "2026-11-25",
+    "rtier": "S"
+   },
+   {
+    "code": "600392",
+    "name": "盛和资源",
+    "sector": "有色",
+    "is_etf": false,
+    "close": 15.65,
+    "chg": 9.98,
+    "stage": "B",
+    "stageName": "B_上车临近",
+    "score": 95,
+    "entry": "4/5",
+    "six": "3/5",
+    "sixGrade": "接近",
+    "j": 86.8,
+    "amt20": "9.23亿",
+    "ma20": 14.638,
+    "ma10": 14.466,
+    "detail": "站上中轨、KDJ低位金叉、higher_low、放量阳线",
+    "reason": "⭐B阶段·上车临近",
+    "action": "⭐ 观察池置顶：每日核对",
+    "m60": "",
+    "rtier": "B"
+   }
+  ],
+  "longterm": [
+   {
+    "code": "002987",
+    "name": "京北方",
+    "sector": "科技",
+    "is_etf": false,
+    "close": 12.47,
+    "chg": 0.73,
+    "stage": "B",
+    "stageName": "B_上车临近",
+    "score": 70,
+    "entry": "3/5",
+    "six": "2/5",
+    "sixGrade": "不足",
+    "j": 81.3,
+    "amt20": "3.68亿",
+    "ma20": 10.942,
+    "ma10": 11.441,
+    "detail": "站上中轨、higher_low、放量阳线",
+    "reason": "📈三段式形态 ·↓·↓↑（↑升1段·↓降2段）｜当前上升段 斜率+1.13%/日·位于百日区间100%分位｜⭐B阶段·上车临近、🧭BOLL三轨同升×13日·底部反转",
+    "action": "⭐ 观察池置顶：每日核对",
+    "m60": "",
+    "bollRev": true,
+    "bollDays": 13,
+    "bollFrom": 42.4,
+    "bollBottom": "2026-11-26",
+    "ltPattern": "·↓·↓↑",
+    "ltSlope": 1.13,
+    "ltPos": 100
+   },
+   {
+    "code": "600850",
+    "name": "电科数字",
+    "sector": "科技",
+    "is_etf": false,
+    "close": 15.5,
+    "chg": 2.38,
+    "stage": "B",
+    "stageName": "B_上车临近",
+    "score": 65,
+    "entry": "3/5",
+    "six": "1/5",
+    "sixGrade": "不足",
+    "j": 55.5,
+    "amt20": "5.55亿",
+    "ma20": 14.454,
+    "ma10": 14.935,
+    "detail": "站上中轨、higher_low、放量阳线",
+    "reason": "📈三段式形态 ↓··↓↑（↑升1段·↓降2段）｜当前上升段 斜率+0.74%/日·位于百日区间83%分位｜⭐B阶段·上车临近、🧭BOLL三轨同升×18日·底部反转",
+    "action": "⭐ 观察池置顶：每日核对",
+    "m60": "",
+    "bollRev": true,
+    "bollDays": 18,
+    "bollFrom": 40.3,
+    "bollBottom": "2026-11-26",
+    "ltPattern": "↓··↓↑",
+    "ltSlope": 0.74,
+    "ltPos": 83
+   },
+   {
+    "code": "000997",
+    "name": "新 大 陆",
+    "sector": "科技",
+    "is_etf": false,
+    "close": 19.02,
+    "chg": -0.68,
+    "stage": "B",
+    "stageName": "B_上车临近",
+    "score": 75,
+    "entry": "3/5",
+    "six": "3/5",
+    "sixGrade": "接近",
+    "j": 62.3,
+    "amt20": "4.07亿",
+    "ma20": 18.109,
+    "ma10": 18.726,
+    "detail": "站上中轨、higher_low、放量阳线",
+    "reason": "📈三段式形态 ·↓↓↓↑（↑升1段·↓降3段）｜当前上升段 斜率+0.73%/日·位于百日区间62%分位｜⭐B阶段·上车临近、🧭BOLL三轨同升×16日·底部反转",
+    "action": "⭐ 观察池置顶：每日核对",
+    "m60": "",
+    "bollRev": true,
+    "bollDays": 16,
+    "bollFrom": 28.0,
+    "bollBottom": "2026-11-26",
+    "ltPattern": "·↓↓↓↑",
+    "ltSlope": 0.73,
+    "ltPos": 62
+   },
+   {
+    "code": "600776",
+    "name": "东方通信",
+    "sector": "科技",
+    "is_etf": false,
+    "close": 12.61,
+    "chg": 1.86,
+    "stage": "B",
+    "stageName": "B_上车临近",
+    "score": 65,
+    "entry": "3/5",
+    "six": "1/5",
+    "sixGrade": "不足",
+    "j": 85.2,
+    "amt20": "4.46亿",
+    "ma20": 11.647,
+    "ma10": 12.01,
+    "detail": "站上中轨、higher_low、放量阳线",
+    "reason": "📈三段式形态 ··↓·↑（↑升1段·↓降1段）｜当前上升段 斜率+0.72%/日·位于百日区间62%分位｜⭐B阶段·上车临近、🧭BOLL三轨同升×9日·底部反转",
+    "action": "⭐ 观察池置顶：每日核对",
+    "m60": "",
+    "bollRev": true,
+    "bollDays": 9,
+    "bollFrom": 26.4,
+    "bollBottom": "2026-11-25",
+    "ltPattern": "··↓·↑",
+    "ltSlope": 0.72,
+    "ltPos": 62
+   },
+   {
+    "code": "002517",
+    "name": "恺英网络",
+    "sector": "科技",
+    "is_etf": false,
+    "close": 15.79,
+    "chg": -0.63,
+    "stage": "C",
+    "stageName": "C_趋势中",
+    "score": 55,
+    "entry": "2/5",
+    "six": "3/5",
+    "sixGrade": "接近",
+    "j": 76.6,
+    "amt20": "5.08亿",
+    "ma20": 14.999,
+    "ma10": 15.403,
+    "detail": "站上中轨、higher_low",
+    "reason": "📈三段式形态 ↓··↓↑（↑升1段·↓降2段）｜当前上升段 斜率+0.57%/日·位于百日区间51%分位｜五信号共振·趋势确认、🧭BOLL三轨同升×8日·底部反转",
+    "action": "持有者拿住，未上车不追",
+    "m60": "",
+    "bollRev": true,
+    "bollDays": 8,
+    "bollFrom": 21.9,
+    "bollBottom": "2026-11-26",
+    "ltPattern": "↓··↓↑",
+    "ltSlope": 0.57,
+    "ltPos": 51
+   }
+  ],
+  "monster": []
+ },
+ "count": 83
+}
